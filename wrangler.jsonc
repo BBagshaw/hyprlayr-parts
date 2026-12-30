@@ -1,0 +1,10 @@
+{
+  "name": "hyprlayr-parts",
+  "compatibility_date": "2026-12-17",
+  // There is no server code. Cloudflare only serves the static library files in ./public.
+  "assets": { "directory": "./public" },
+  // Free custom domain route; change in one place if moving to R2 later.
+  "routes": [{ "pattern": "parts.hyprlayr.com", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false
+}

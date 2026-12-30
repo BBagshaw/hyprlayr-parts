@@ -1,0 +1,995 @@
+{
+  "library": "cern",
+  "license": "CERN-OHL-P-2.0",
+  "sourceUrl": "https://gitlab.com/ohwr/cern-kicad-libs",
+  "generatedAt": "2026-12-30T23:35:01.253Z",
+  "totalParts": 24586,
+  "totalSymbols": 8605,
+  "totalFootprints": 9497,
+  "statusCounts": {
+    "preferred": 1657,
+    "active": 19800,
+    "not_recommended": 2634,
+    "obsolete": 486,
+    "sourcing_difficulty": 3,
+    "preliminary": 6
+  },
+  "tables": [
+    {
+      "name": "3M",
+      "slug": "3m",
+      "file": "tables/3m.json",
+      "count": 359,
+      "obsoleteCount": 2,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "AMPHENOL",
+      "slug": "amphenol",
+      "file": "tables/amphenol.json",
+      "count": 207,
+      "obsoleteCount": 2,
+      "notRecommendedCount": 1
+    },
+    {
+      "name": "Analog & Interface",
+      "slug": "analog-interface",
+      "file": "tables/analog-interface.json",
+      "count": 2271,
+      "obsoleteCount": 20,
+      "notRecommendedCount": 51
+    },
+    {
+      "name": "Batteries",
+      "slug": "batteries",
+      "file": "tables/batteries.json",
+      "count": 35,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Bonding",
+      "slug": "bonding",
+      "file": "tables/bonding.json",
+      "count": 19,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Capacitors Networks SMD",
+      "slug": "capacitors-networks-smd",
+      "file": "tables/capacitors-networks-smd.json",
+      "count": 5,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Capacitors Networks THD",
+      "slug": "capacitors-networks-thd",
+      "file": "tables/capacitors-networks-thd.json",
+      "count": 1,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Capacitors SMD",
+      "slug": "capacitors-smd",
+      "file": "tables/capacitors-smd.json",
+      "count": 1184,
+      "obsoleteCount": 9,
+      "notRecommendedCount": 260
+    },
+    {
+      "name": "Capacitors THD",
+      "slug": "capacitors-thd",
+      "file": "tables/capacitors-thd.json",
+      "count": 687,
+      "obsoleteCount": 32,
+      "notRecommendedCount": 33
+    },
+    {
+      "name": "Cores",
+      "slug": "cores",
+      "file": "tables/cores.json",
+      "count": 30,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Crystals & Oscillators",
+      "slug": "crystals-oscillators",
+      "file": "tables/crystals-oscillators.json",
+      "count": 343,
+      "obsoleteCount": 5,
+      "notRecommendedCount": 3
+    },
+    {
+      "name": "DC-DC Converters",
+      "slug": "dc-dc-converters",
+      "file": "tables/dc-dc-converters.json",
+      "count": 469,
+      "obsoleteCount": 6,
+      "notRecommendedCount": 20
+    },
+    {
+      "name": "Diodes",
+      "slug": "diodes",
+      "file": "tables/diodes.json",
+      "count": 996,
+      "obsoleteCount": 47,
+      "notRecommendedCount": 5
+    },
+    {
+      "name": "ERNI",
+      "slug": "erni",
+      "file": "tables/erni.json",
+      "count": 78,
+      "obsoleteCount": 3,
+      "notRecommendedCount": 2
+    },
+    {
+      "name": "FCI",
+      "slug": "fci",
+      "file": "tables/fci.json",
+      "count": 83,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Fasteners & Fixings",
+      "slug": "fasteners-fixings",
+      "file": "tables/fasteners-fixings.json",
+      "count": 374,
+      "obsoleteCount": 6,
+      "notRecommendedCount": 11
+    },
+    {
+      "name": "Fuses",
+      "slug": "fuses",
+      "file": "tables/fuses.json",
+      "count": 409,
+      "obsoleteCount": 22,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "HARTING",
+      "slug": "harting",
+      "file": "tables/harting.json",
+      "count": 328,
+      "obsoleteCount": 11,
+      "notRecommendedCount": 26
+    },
+    {
+      "name": "HARWIN",
+      "slug": "harwin",
+      "file": "tables/harwin.json",
+      "count": 145,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 3
+    },
+    {
+      "name": "Heat-Sinks",
+      "slug": "heat-sinks",
+      "file": "tables/heat-sinks.json",
+      "count": 123,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 1
+    },
+    {
+      "name": "Inductors SMD",
+      "slug": "inductors-smd",
+      "file": "tables/inductors-smd.json",
+      "count": 736,
+      "obsoleteCount": 23,
+      "notRecommendedCount": 3
+    },
+    {
+      "name": "Inductors THD",
+      "slug": "inductors-thd",
+      "file": "tables/inductors-thd.json",
+      "count": 125,
+      "obsoleteCount": 1,
+      "notRecommendedCount": 2
+    },
+    {
+      "name": "LEDs & Displays",
+      "slug": "leds-displays",
+      "file": "tables/leds-displays.json",
+      "count": 533,
+      "obsoleteCount": 8,
+      "notRecommendedCount": 34
+    },
+    {
+      "name": "LEMO",
+      "slug": "lemo",
+      "file": "tables/lemo.json",
+      "count": 93,
+      "obsoleteCount": 1,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Logic",
+      "slug": "logic",
+      "file": "tables/logic.json",
+      "count": 781,
+      "obsoleteCount": 23,
+      "notRecommendedCount": 19
+    },
+    {
+      "name": "MENTOR",
+      "slug": "mentor",
+      "file": "tables/mentor.json",
+      "count": 10,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MOLEX",
+      "slug": "molex",
+      "file": "tables/molex.json",
+      "count": 510,
+      "obsoleteCount": 11,
+      "notRecommendedCount": 7
+    },
+    {
+      "name": "Metal Screening Box",
+      "slug": "metal-screening-box",
+      "file": "tables/metal-screening-box.json",
+      "count": 67,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Miscellaneous",
+      "slug": "miscellaneous",
+      "file": "tables/miscellaneous.json",
+      "count": 981,
+      "obsoleteCount": 12,
+      "notRecommendedCount": 42
+    },
+    {
+      "name": "Operational Amplifiers",
+      "slug": "operational-amplifiers",
+      "file": "tables/operational-amplifiers.json",
+      "count": 1614,
+      "obsoleteCount": 19,
+      "notRecommendedCount": 56
+    },
+    {
+      "name": "Optocouplers",
+      "slug": "optocouplers",
+      "file": "tables/optocouplers.json",
+      "count": 221,
+      "obsoleteCount": 8,
+      "notRecommendedCount": 3
+    },
+    {
+      "name": "PCB Modules",
+      "slug": "pcb-modules",
+      "file": "tables/pcb-modules.json",
+      "count": 125,
+      "obsoleteCount": 1,
+      "notRecommendedCount": 2
+    },
+    {
+      "name": "PHOENIX",
+      "slug": "phoenix",
+      "file": "tables/phoenix.json",
+      "count": 373,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Pads",
+      "slug": "pads",
+      "file": "tables/pads.json",
+      "count": 141,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 2
+    },
+    {
+      "name": "Potentiometers SMD",
+      "slug": "potentiometers-smd",
+      "file": "tables/potentiometers-smd.json",
+      "count": 68,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Potentiometers THD",
+      "slug": "potentiometers-thd",
+      "file": "tables/potentiometers-thd.json",
+      "count": 97,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Power Supplies",
+      "slug": "power-supplies",
+      "file": "tables/power-supplies.json",
+      "count": 112,
+      "obsoleteCount": 5,
+      "notRecommendedCount": 2
+    },
+    {
+      "name": "Regulators",
+      "slug": "regulators",
+      "file": "tables/regulators.json",
+      "count": 1076,
+      "obsoleteCount": 16,
+      "notRecommendedCount": 60
+    },
+    {
+      "name": "Relays",
+      "slug": "relays",
+      "file": "tables/relays.json",
+      "count": 313,
+      "obsoleteCount": 8,
+      "notRecommendedCount": 116
+    },
+    {
+      "name": "Resistor Networks SMD",
+      "slug": "resistor-networks-smd",
+      "file": "tables/resistor-networks-smd.json",
+      "count": 144,
+      "obsoleteCount": 4,
+      "notRecommendedCount": 6
+    },
+    {
+      "name": "Resistor Networks THD",
+      "slug": "resistor-networks-thd",
+      "file": "tables/resistor-networks-thd.json",
+      "count": 47,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 2
+    },
+    {
+      "name": "Resistors SMD",
+      "slug": "resistors-smd",
+      "file": "tables/resistors-smd.json",
+      "count": 2716,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 1640
+    },
+    {
+      "name": "Resistors THD",
+      "slug": "resistors-thd",
+      "file": "tables/resistors-thd.json",
+      "count": 946,
+      "obsoleteCount": 29,
+      "notRecommendedCount": 119
+    },
+    {
+      "name": "SAMTEC",
+      "slug": "samtec",
+      "file": "tables/samtec.json",
+      "count": 1405,
+      "obsoleteCount": 4,
+      "notRecommendedCount": 29
+    },
+    {
+      "name": "SOURIAU",
+      "slug": "souriau",
+      "file": "tables/souriau.json",
+      "count": 97,
+      "obsoleteCount": 2,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "STELVIO-KONTEK COMATEL",
+      "slug": "stelvio-kontek-comatel",
+      "file": "tables/stelvio-kontek-comatel.json",
+      "count": 107,
+      "obsoleteCount": 47,
+      "notRecommendedCount": 20
+    },
+    {
+      "name": "Sensors",
+      "slug": "sensors",
+      "file": "tables/sensors.json",
+      "count": 251,
+      "obsoleteCount": 2,
+      "notRecommendedCount": 14
+    },
+    {
+      "name": "Sockets",
+      "slug": "sockets",
+      "file": "tables/sockets.json",
+      "count": 167,
+      "obsoleteCount": 3,
+      "notRecommendedCount": 6
+    },
+    {
+      "name": "Standard Logic",
+      "slug": "standard-logic",
+      "file": "tables/standard-logic.json",
+      "count": 819,
+      "obsoleteCount": 42,
+      "notRecommendedCount": 10
+    },
+    {
+      "name": "Switches",
+      "slug": "switches",
+      "file": "tables/switches.json",
+      "count": 236,
+      "obsoleteCount": 9,
+      "notRecommendedCount": 4
+    },
+    {
+      "name": "TYCO",
+      "slug": "tyco",
+      "file": "tables/tyco.json",
+      "count": 471,
+      "obsoleteCount": 5,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Thermistors And Varistors",
+      "slug": "thermistors-and-varistors",
+      "file": "tables/thermistors-and-varistors.json",
+      "count": 54,
+      "obsoleteCount": 3,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Transformers",
+      "slug": "transformers",
+      "file": "tables/transformers.json",
+      "count": 233,
+      "obsoleteCount": 2,
+      "notRecommendedCount": 1
+    },
+    {
+      "name": "Transistors",
+      "slug": "transistors",
+      "file": "tables/transistors.json",
+      "count": 709,
+      "obsoleteCount": 33,
+      "notRecommendedCount": 19
+    },
+    {
+      "name": "WEIDMULLER",
+      "slug": "weidmuller",
+      "file": "tables/weidmuller.json",
+      "count": 62,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    }
+  ],
+  "symbols": {
+    "Analog & Interface": {
+      "count": 2085,
+      "files": [
+        "symbols/analog-interface.json"
+      ]
+    },
+    "Batteries": {
+      "count": 10,
+      "files": [
+        "symbols/batteries.json"
+      ]
+    },
+    "Bonding": {
+      "count": 19,
+      "files": [
+        "symbols/bonding.json"
+      ]
+    },
+    "Capacitors": {
+      "count": 26,
+      "files": [
+        "symbols/capacitors.json"
+      ]
+    },
+    "Connectors": {
+      "count": 1477,
+      "files": [
+        "symbols/connectors-0.json",
+        "symbols/connectors-1.json"
+      ],
+      "indexFile": "symbols/connectors.index.json"
+    },
+    "Crystals & Oscillators": {
+      "count": 133,
+      "files": [
+        "symbols/crystals-oscillators.json"
+      ]
+    },
+    "DC-DC Converters": {
+      "count": 270,
+      "files": [
+        "symbols/dc-dc-converters.json"
+      ]
+    },
+    "Diodes": {
+      "count": 157,
+      "files": [
+        "symbols/diodes.json"
+      ]
+    },
+    "Fasteners & Fixings": {
+      "count": 61,
+      "files": [
+        "symbols/fasteners-fixings.json"
+      ]
+    },
+    "Fuses": {
+      "count": 12,
+      "files": [
+        "symbols/fuses.json"
+      ]
+    },
+    "Graphical Shematic Symbol": {
+      "count": 58,
+      "files": [
+        "symbols/graphical-shematic-symbol.json"
+      ]
+    },
+    "Heat-Sinks": {
+      "count": 13,
+      "files": [
+        "symbols/heat-sinks.json"
+      ]
+    },
+    "Inductors & Transformers": {
+      "count": 268,
+      "files": [
+        "symbols/inductors-transformers.json"
+      ]
+    },
+    "LEDs & Displays": {
+      "count": 179,
+      "files": [
+        "symbols/leds-displays.json"
+      ]
+    },
+    "Logic": {
+      "count": 736,
+      "files": [
+        "symbols/logic-0.json",
+        "symbols/logic-1.json"
+      ],
+      "indexFile": "symbols/logic.index.json"
+    },
+    "Metal Screening Box": {
+      "count": 25,
+      "files": [
+        "symbols/metal-screening-box.json"
+      ]
+    },
+    "Operational Amplifiers": {
+      "count": 638,
+      "files": [
+        "symbols/operational-amplifiers.json"
+      ]
+    },
+    "Optocouplers": {
+      "count": 97,
+      "files": [
+        "symbols/optocouplers.json"
+      ]
+    },
+    "PCB Modules": {
+      "count": 111,
+      "files": [
+        "symbols/pcb-modules.json"
+      ]
+    },
+    "Pads": {
+      "count": 26,
+      "files": [
+        "symbols/pads.json"
+      ]
+    },
+    "Power Supplies": {
+      "count": 72,
+      "files": [
+        "symbols/power-supplies.json"
+      ]
+    },
+    "Regulators": {
+      "count": 731,
+      "files": [
+        "symbols/regulators.json"
+      ]
+    },
+    "Relays": {
+      "count": 219,
+      "files": [
+        "symbols/relays.json"
+      ]
+    },
+    "Resistors": {
+      "count": 104,
+      "files": [
+        "symbols/resistors.json"
+      ]
+    },
+    "Sensors": {
+      "count": 193,
+      "files": [
+        "symbols/sensors.json"
+      ]
+    },
+    "Sockets": {
+      "count": 94,
+      "files": [
+        "symbols/sockets.json"
+      ]
+    },
+    "Standard Logic": {
+      "count": 394,
+      "files": [
+        "symbols/standard-logic.json"
+      ]
+    },
+    "Switches": {
+      "count": 118,
+      "files": [
+        "symbols/switches.json"
+      ]
+    },
+    "Transistors": {
+      "count": 279,
+      "files": [
+        "symbols/transistors.json"
+      ]
+    }
+  },
+  "footprints": {
+    "3M SMD": {
+      "count": 10,
+      "files": [
+        "footprints/3m-smd.json"
+      ]
+    },
+    "3M THD": {
+      "count": 194,
+      "files": [
+        "footprints/3m-thd.json"
+      ]
+    },
+    "AMPHENOL SMD": {
+      "count": 35,
+      "files": [
+        "footprints/amphenol-smd.json"
+      ]
+    },
+    "AMPHENOL THD": {
+      "count": 110,
+      "files": [
+        "footprints/amphenol-thd.json"
+      ]
+    },
+    "Batteries": {
+      "count": 27,
+      "files": [
+        "footprints/batteries.json"
+      ]
+    },
+    "COMATEL SMD": {
+      "count": 1,
+      "files": [
+        "footprints/comatel-smd.json"
+      ]
+    },
+    "COMATEL THD": {
+      "count": 70,
+      "files": [
+        "footprints/comatel-thd.json"
+      ]
+    },
+    "Capacitors SMD": {
+      "count": 179,
+      "files": [
+        "footprints/capacitors-smd.json"
+      ]
+    },
+    "Capacitors THD": {
+      "count": 412,
+      "files": [
+        "footprints/capacitors-thd.json"
+      ]
+    },
+    "Cores": {
+      "count": 32,
+      "files": [
+        "footprints/cores.json"
+      ]
+    },
+    "ERNI SMD": {
+      "count": 39,
+      "files": [
+        "footprints/erni-smd.json"
+      ]
+    },
+    "ERNI THD": {
+      "count": 34,
+      "files": [
+        "footprints/erni-thd.json"
+      ]
+    },
+    "FCI SMD": {
+      "count": 13,
+      "files": [
+        "footprints/fci-smd.json"
+      ]
+    },
+    "FCI THD": {
+      "count": 34,
+      "files": [
+        "footprints/fci-thd.json"
+      ]
+    },
+    "Fasteners & Fixings": {
+      "count": 371,
+      "files": [
+        "footprints/fasteners-fixings.json"
+      ]
+    },
+    "Fuses": {
+      "count": 159,
+      "files": [
+        "footprints/fuses.json"
+      ]
+    },
+    "HARTING SMD": {
+      "count": 11,
+      "files": [
+        "footprints/harting-smd.json"
+      ]
+    },
+    "HARTING THD": {
+      "count": 226,
+      "files": [
+        "footprints/harting-thd.json"
+      ]
+    },
+    "HARWIN SMD": {
+      "count": 27,
+      "files": [
+        "footprints/harwin-smd.json"
+      ]
+    },
+    "HARWIN THD": {
+      "count": 51,
+      "files": [
+        "footprints/harwin-thd.json"
+      ]
+    },
+    "Heat-Sinks": {
+      "count": 123,
+      "files": [
+        "footprints/heat-sinks.json"
+      ]
+    },
+    "ICs And Semiconductors BONDING": {
+      "count": 22,
+      "files": [
+        "footprints/ics-and-semiconductors-bonding.json"
+      ]
+    },
+    "ICs And Semiconductors SMD": {
+      "count": 1778,
+      "files": [
+        "footprints/ics-and-semiconductors-smd.json"
+      ]
+    },
+    "ICs And Semiconductors SMD_BGA": {
+      "count": 225,
+      "files": [
+        "footprints/ics-and-semiconductors-smd-bga.json"
+      ]
+    },
+    "ICs And Semiconductors THD": {
+      "count": 857,
+      "files": [
+        "footprints/ics-and-semiconductors-thd.json"
+      ]
+    },
+    "Inductors SMD": {
+      "count": 343,
+      "files": [
+        "footprints/inductors-smd.json"
+      ]
+    },
+    "Inductors THD": {
+      "count": 72,
+      "files": [
+        "footprints/inductors-thd.json"
+      ]
+    },
+    "LEMO SMD": {
+      "count": 1,
+      "files": [
+        "footprints/lemo-smd.json"
+      ]
+    },
+    "LEMO THD": {
+      "count": 84,
+      "files": [
+        "footprints/lemo-thd.json"
+      ]
+    },
+    "MENTOR SMD": {
+      "count": 1,
+      "files": [
+        "footprints/mentor-smd.json"
+      ]
+    },
+    "MENTOR THD": {
+      "count": 10,
+      "files": [
+        "footprints/mentor-thd.json"
+      ]
+    },
+    "MOLEX SMD": {
+      "count": 123,
+      "files": [
+        "footprints/molex-smd.json"
+      ]
+    },
+    "MOLEX THD": {
+      "count": 170,
+      "files": [
+        "footprints/molex-thd.json"
+      ]
+    },
+    "Metal Screening Box": {
+      "count": 67,
+      "files": [
+        "footprints/metal-screening-box.json"
+      ]
+    },
+    "Miscellaneous SMD": {
+      "count": 222,
+      "files": [
+        "footprints/miscellaneous-smd.json"
+      ]
+    },
+    "Miscellaneous THD": {
+      "count": 454,
+      "files": [
+        "footprints/miscellaneous-thd.json"
+      ]
+    },
+    "Networks SMD": {
+      "count": 36,
+      "files": [
+        "footprints/networks-smd.json"
+      ]
+    },
+    "Networks THD": {
+      "count": 27,
+      "files": [
+        "footprints/networks-thd.json"
+      ]
+    },
+    "PCB Modules": {
+      "count": 108,
+      "files": [
+        "footprints/pcb-modules.json"
+      ]
+    },
+    "PHOENIX SMD": {
+      "count": 5,
+      "files": [
+        "footprints/phoenix-smd.json"
+      ]
+    },
+    "PHOENIX THD": {
+      "count": 216,
+      "files": [
+        "footprints/phoenix-thd.json"
+      ]
+    },
+    "Pads": {
+      "count": 134,
+      "files": [
+        "footprints/pads.json"
+      ]
+    },
+    "Potentiometers SMD": {
+      "count": 12,
+      "files": [
+        "footprints/potentiometers-smd.json"
+      ]
+    },
+    "Potentiometers THD": {
+      "count": 21,
+      "files": [
+        "footprints/potentiometers-thd.json"
+      ]
+    },
+    "Relays": {
+      "count": 223,
+      "files": [
+        "footprints/relays.json"
+      ]
+    },
+    "Resistors SMD": {
+      "count": 139,
+      "files": [
+        "footprints/resistors-smd.json"
+      ]
+    },
+    "Resistors THD": {
+      "count": 184,
+      "files": [
+        "footprints/resistors-thd.json"
+      ]
+    },
+    "SAMTEC SMD": {
+      "count": 385,
+      "files": [
+        "footprints/samtec-smd.json"
+      ]
+    },
+    "SAMTEC THD": {
+      "count": 410,
+      "files": [
+        "footprints/samtec-thd.json"
+      ]
+    },
+    "SOURIAU SMD": {
+      "count": 1,
+      "files": [
+        "footprints/souriau-smd.json"
+      ]
+    },
+    "SOURIAU THD": {
+      "count": 63,
+      "files": [
+        "footprints/souriau-thd.json"
+      ]
+    },
+    "Sockets": {
+      "count": 150,
+      "files": [
+        "footprints/sockets.json"
+      ]
+    },
+    "Switches": {
+      "count": 228,
+      "files": [
+        "footprints/switches.json"
+      ]
+    },
+    "TYCO SMD": {
+      "count": 48,
+      "files": [
+        "footprints/tyco-smd.json"
+      ]
+    },
+    "TYCO THD": {
+      "count": 278,
+      "files": [
+        "footprints/tyco-thd.json"
+      ]
+    },
+    "Thermistors And Varistors": {
+      "count": 42,
+      "files": [
+        "footprints/thermistors-and-varistors.json"
+      ]
+    },
+    "Transformers": {
+      "count": 165,
+      "files": [
+        "footprints/transformers.json"
+      ]
+    },
+    "WEIDMULLER SMD": {
+      "count": 1,
+      "files": [
+        "footprints/weidmuller-smd.json"
+      ]
+    },
+    "WEIDMULLER THD": {
+      "count": 34,
+      "files": [
+        "footprints/weidmuller-thd.json"
+      ]
+    }
+  }
+}

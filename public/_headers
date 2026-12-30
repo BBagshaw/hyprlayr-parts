@@ -1,0 +1,17 @@
+/*
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET, HEAD, OPTIONS
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+/cern/index.json
+  Cache-Control: public, max-age=3600
+
+/cern/tables/*
+  Cache-Control: public, max-age=86400
+
+/cern/symbols/*
+  Cache-Control: public, max-age=86400
+
+/cern/footprints/*
+  Cache-Control: public, max-age=86400
