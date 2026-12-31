@@ -7,6 +7,9 @@
 /cern/index.json
   Cache-Control: public, max-age=3600
 
+/cern/search.json
+  Cache-Control: public, max-age=3600
+
 /cern/tables/*
   Cache-Control: public, max-age=86400
 
