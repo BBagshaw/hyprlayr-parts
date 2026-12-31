@@ -1,0 +1,1 @@
+[{"id":"kicad:cpu-powerpc:MPC8641D","source":{"library":"kicad","license":"CC-BY-SA-4.0","table":"CPU_PowerPC","pinoutChecked":false},"partNumber":"MPC8641D","description":"Freescale PowerPC E600 core, package BGA1023 pins pitch 1mm","value":"MPC8641D","pinCount":1022,"status":"active","symbolRef":"CPU_PowerPC:MPC8641D","specs":{}}]

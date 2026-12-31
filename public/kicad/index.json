@@ -1,0 +1,4059 @@
+{
+  "library": "kicad",
+  "license": "CC-BY-SA-4.0",
+  "sourceUrl": "https://gitlab.com/kicad/libraries/kicad-symbols",
+  "generatedAt": "2026-12-31T09:00:49.272Z",
+  "totalParts": 22887,
+  "totalSymbols": 22951,
+  "totalFootprints": 15478,
+  "statusCounts": {
+    "preferred": 0,
+    "active": 22887,
+    "not_recommended": 0,
+    "obsolete": 0,
+    "sourcing_difficulty": 0,
+    "preliminary": 0
+  },
+  "tables": [
+    {
+      "name": "4xxx_IEEE",
+      "slug": "4xxx-ieee",
+      "file": "tables/4xxx-ieee.json",
+      "count": 99,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "4xxx",
+      "slug": "4xxx",
+      "file": "tables/4xxx.json",
+      "count": 52,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "74xGxx",
+      "slug": "74xgxx",
+      "file": "tables/74xgxx.json",
+      "count": 174,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "74xx_IEEE",
+      "slug": "74xx-ieee",
+      "file": "tables/74xx-ieee.json",
+      "count": 185,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "74xx",
+      "slug": "74xx",
+      "file": "tables/74xx.json",
+      "count": 277,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Amplifier_Audio",
+      "slug": "amplifier-audio",
+      "file": "tables/amplifier-audio.json",
+      "count": 107,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Amplifier_Buffer",
+      "slug": "amplifier-buffer",
+      "file": "tables/amplifier-buffer.json",
+      "count": 12,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Amplifier_Current",
+      "slug": "amplifier-current",
+      "file": "tables/amplifier-current.json",
+      "count": 152,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Amplifier_Difference",
+      "slug": "amplifier-difference",
+      "file": "tables/amplifier-difference.json",
+      "count": 18,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Amplifier_Instrumentation",
+      "slug": "amplifier-instrumentation",
+      "file": "tables/amplifier-instrumentation.json",
+      "count": 42,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Amplifier_Operational",
+      "slug": "amplifier-operational",
+      "file": "tables/amplifier-operational.json",
+      "count": 436,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Amplifier_Video",
+      "slug": "amplifier-video",
+      "file": "tables/amplifier-video.json",
+      "count": 3,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Analog_ADC",
+      "slug": "analog-adc",
+      "file": "tables/analog-adc.json",
+      "count": 189,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Analog_DAC",
+      "slug": "analog-dac",
+      "file": "tables/analog-dac.json",
+      "count": 156,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Analog_Switch",
+      "slug": "analog-switch",
+      "file": "tables/analog-switch.json",
+      "count": 174,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Analog",
+      "slug": "analog",
+      "file": "tables/analog.json",
+      "count": 22,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Audio",
+      "slug": "audio",
+      "file": "tables/audio.json",
+      "count": 118,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Battery_Management",
+      "slug": "battery-management",
+      "file": "tables/battery-management.json",
+      "count": 164,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Buffer",
+      "slug": "buffer",
+      "file": "tables/buffer.json",
+      "count": 2,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Comparator",
+      "slug": "comparator",
+      "file": "tables/comparator.json",
+      "count": 61,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Connector_Audio",
+      "slug": "connector-audio",
+      "file": "tables/connector-audio.json",
+      "count": 233,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Connector_Generic_MountingPin",
+      "slug": "connector-generic-mountingpin",
+      "file": "tables/connector-generic-mountingpin.json",
+      "count": 334,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Connector_Generic_Shielded",
+      "slug": "connector-generic-shielded",
+      "file": "tables/connector-generic-shielded.json",
+      "count": 335,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Connector_Generic",
+      "slug": "connector-generic",
+      "file": "tables/connector-generic.json",
+      "count": 334,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Connector",
+      "slug": "connector",
+      "file": "tables/connector.json",
+      "count": 401,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Converter_ACDC",
+      "slug": "converter-acdc",
+      "file": "tables/converter-acdc.json",
+      "count": 242,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Converter_DCDC_Isolated",
+      "slug": "converter-dcdc-isolated",
+      "file": "tables/converter-dcdc-isolated.json",
+      "count": 1174,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Converter_DCDC",
+      "slug": "converter-dcdc",
+      "file": "tables/converter-dcdc.json",
+      "count": 181,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "CPLD_Altera",
+      "slug": "cpld-altera",
+      "file": "tables/cpld-altera.json",
+      "count": 26,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "CPLD_Microchip",
+      "slug": "cpld-microchip",
+      "file": "tables/cpld-microchip.json",
+      "count": 8,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "CPLD_Renesas",
+      "slug": "cpld-renesas",
+      "file": "tables/cpld-renesas.json",
+      "count": 5,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "CPLD_Xilinx",
+      "slug": "cpld-xilinx",
+      "file": "tables/cpld-xilinx.json",
+      "count": 22,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "CPU_NXP_6800",
+      "slug": "cpu-nxp-6800",
+      "file": "tables/cpu-nxp-6800.json",
+      "count": 12,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "CPU_NXP_68000",
+      "slug": "cpu-nxp-68000",
+      "file": "tables/cpu-nxp-68000.json",
+      "count": 6,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "CPU_NXP_IMX",
+      "slug": "cpu-nxp-imx",
+      "file": "tables/cpu-nxp-imx.json",
+      "count": 18,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "CPU_PowerPC",
+      "slug": "cpu-powerpc",
+      "file": "tables/cpu-powerpc.json",
+      "count": 1,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "CPU",
+      "slug": "cpu",
+      "file": "tables/cpu.json",
+      "count": 8,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Device",
+      "slug": "device",
+      "file": "tables/device.json",
+      "count": 537,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Diode_Bridge",
+      "slug": "diode-bridge",
+      "file": "tables/diode-bridge.json",
+      "count": 214,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Diode_Laser",
+      "slug": "diode-laser",
+      "file": "tables/diode-laser.json",
+      "count": 5,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Diode",
+      "slug": "diode",
+      "file": "tables/diode.json",
+      "count": 763,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Display_Character",
+      "slug": "display-character",
+      "file": "tables/display-character.json",
+      "count": 130,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Display_Graphic",
+      "slug": "display-graphic",
+      "file": "tables/display-graphic.json",
+      "count": 40,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Driver_Display",
+      "slug": "driver-display",
+      "file": "tables/driver-display.json",
+      "count": 15,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Driver_FET",
+      "slug": "driver-fet",
+      "file": "tables/driver-fet.json",
+      "count": 217,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Driver_LED",
+      "slug": "driver-led",
+      "file": "tables/driver-led.json",
+      "count": 131,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Driver_Motor",
+      "slug": "driver-motor",
+      "file": "tables/driver-motor.json",
+      "count": 100,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Driver",
+      "slug": "driver",
+      "file": "tables/driver.json",
+      "count": 10,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "DSP_AnalogDevices",
+      "slug": "dsp-analogdevices",
+      "file": "tables/dsp-analogdevices.json",
+      "count": 5,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "DSP_Freescale",
+      "slug": "dsp-freescale",
+      "file": "tables/dsp-freescale.json",
+      "count": 1,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "DSP_Microchip_DSPIC33",
+      "slug": "dsp-microchip-dspic33",
+      "file": "tables/dsp-microchip-dspic33.json",
+      "count": 19,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "DSP_Motorola",
+      "slug": "dsp-motorola",
+      "file": "tables/dsp-motorola.json",
+      "count": 1,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "DSP_Texas",
+      "slug": "dsp-texas",
+      "file": "tables/dsp-texas.json",
+      "count": 1,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Fiber_Optic",
+      "slug": "fiber-optic",
+      "file": "tables/fiber-optic.json",
+      "count": 2,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Filter",
+      "slug": "filter",
+      "file": "tables/filter.json",
+      "count": 141,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "FPGA_Altera_MAX10",
+      "slug": "fpga-altera-max10",
+      "file": "tables/fpga-altera-max10.json",
+      "count": 2,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "FPGA_CologneChip_GateMate",
+      "slug": "fpga-colognechip-gatemate",
+      "file": "tables/fpga-colognechip-gatemate.json",
+      "count": 1,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "FPGA_Efinix_Trion",
+      "slug": "fpga-efinix-trion",
+      "file": "tables/fpga-efinix-trion.json",
+      "count": 1,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "FPGA_Lattice",
+      "slug": "fpga-lattice",
+      "file": "tables/fpga-lattice.json",
+      "count": 25,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "FPGA_Microsemi",
+      "slug": "fpga-microsemi",
+      "file": "tables/fpga-microsemi.json",
+      "count": 18,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "FPGA_Xilinx_Artix7",
+      "slug": "fpga-xilinx-artix7",
+      "file": "tables/fpga-xilinx-artix7.json",
+      "count": 27,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "FPGA_Xilinx_Kintex7",
+      "slug": "fpga-xilinx-kintex7",
+      "file": "tables/fpga-xilinx-kintex7.json",
+      "count": 18,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "FPGA_Xilinx_Spartan6",
+      "slug": "fpga-xilinx-spartan6",
+      "file": "tables/fpga-xilinx-spartan6.json",
+      "count": 45,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "FPGA_Xilinx_Virtex5",
+      "slug": "fpga-xilinx-virtex5",
+      "file": "tables/fpga-xilinx-virtex5.json",
+      "count": 41,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "FPGA_Xilinx_Virtex6",
+      "slug": "fpga-xilinx-virtex6",
+      "file": "tables/fpga-xilinx-virtex6.json",
+      "count": 28,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "FPGA_Xilinx_Virtex7",
+      "slug": "fpga-xilinx-virtex7",
+      "file": "tables/fpga-xilinx-virtex7.json",
+      "count": 34,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "FPGA_Xilinx",
+      "slug": "fpga-xilinx",
+      "file": "tables/fpga-xilinx.json",
+      "count": 34,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "GPU",
+      "slug": "gpu",
+      "file": "tables/gpu.json",
+      "count": 3,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Interface_CAN_LIN",
+      "slug": "interface-can-lin",
+      "file": "tables/interface-can-lin.json",
+      "count": 98,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Interface_CurrentLoop",
+      "slug": "interface-currentloop",
+      "file": "tables/interface-currentloop.json",
+      "count": 3,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Interface_Ethernet",
+      "slug": "interface-ethernet",
+      "file": "tables/interface-ethernet.json",
+      "count": 36,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Interface_Expansion",
+      "slug": "interface-expansion",
+      "file": "tables/interface-expansion.json",
+      "count": 111,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Interface_HDMI",
+      "slug": "interface-hdmi",
+      "file": "tables/interface-hdmi.json",
+      "count": 2,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Interface_HID",
+      "slug": "interface-hid",
+      "file": "tables/interface-hid.json",
+      "count": 5,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Interface_LineDriver",
+      "slug": "interface-linedriver",
+      "file": "tables/interface-linedriver.json",
+      "count": 16,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Interface_Optical",
+      "slug": "interface-optical",
+      "file": "tables/interface-optical.json",
+      "count": 43,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Interface_Telecom",
+      "slug": "interface-telecom",
+      "file": "tables/interface-telecom.json",
+      "count": 3,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Interface_UART",
+      "slug": "interface-uart",
+      "file": "tables/interface-uart.json",
+      "count": 168,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Interface_USB",
+      "slug": "interface-usb",
+      "file": "tables/interface-usb.json",
+      "count": 145,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Interface",
+      "slug": "interface",
+      "file": "tables/interface.json",
+      "count": 116,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Isolator_Analog",
+      "slug": "isolator-analog",
+      "file": "tables/isolator-analog.json",
+      "count": 18,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Isolator",
+      "slug": "isolator",
+      "file": "tables/isolator.json",
+      "count": 432,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Jumper",
+      "slug": "jumper",
+      "file": "tables/jumper.json",
+      "count": 11,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "LED",
+      "slug": "led",
+      "file": "tables/led.json",
+      "count": 64,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Logic_LevelTranslator",
+      "slug": "logic-leveltranslator",
+      "file": "tables/logic-leveltranslator.json",
+      "count": 61,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Logic_Programmable",
+      "slug": "logic-programmable",
+      "file": "tables/logic-programmable.json",
+      "count": 16,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_AnalogDevices",
+      "slug": "mcu-analogdevices",
+      "file": "tables/mcu-analogdevices.json",
+      "count": 3,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_Cypress",
+      "slug": "mcu-cypress",
+      "file": "tables/mcu-cypress.json",
+      "count": 36,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_Dialog",
+      "slug": "mcu-dialog",
+      "file": "tables/mcu-dialog.json",
+      "count": 2,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_Espressif",
+      "slug": "mcu-espressif",
+      "file": "tables/mcu-espressif.json",
+      "count": 7,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_Intel",
+      "slug": "mcu-intel",
+      "file": "tables/mcu-intel.json",
+      "count": 31,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_Microchip_8051",
+      "slug": "mcu-microchip-8051",
+      "file": "tables/mcu-microchip-8051.json",
+      "count": 15,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_Microchip_ATmega",
+      "slug": "mcu-microchip-atmega",
+      "file": "tables/mcu-microchip-atmega.json",
+      "count": 440,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_Microchip_ATtiny",
+      "slug": "mcu-microchip-attiny",
+      "file": "tables/mcu-microchip-attiny.json",
+      "count": 223,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_Microchip_AVR_Dx",
+      "slug": "mcu-microchip-avr-dx",
+      "file": "tables/mcu-microchip-avr-dx.json",
+      "count": 50,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_Microchip_AVR",
+      "slug": "mcu-microchip-avr",
+      "file": "tables/mcu-microchip-avr.json",
+      "count": 19,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_Microchip_PIC10",
+      "slug": "mcu-microchip-pic10",
+      "file": "tables/mcu-microchip-pic10.json",
+      "count": 24,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_Microchip_PIC12",
+      "slug": "mcu-microchip-pic12",
+      "file": "tables/mcu-microchip-pic12.json",
+      "count": 114,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_Microchip_PIC16",
+      "slug": "mcu-microchip-pic16",
+      "file": "tables/mcu-microchip-pic16.json",
+      "count": 260,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_Microchip_PIC18",
+      "slug": "mcu-microchip-pic18",
+      "file": "tables/mcu-microchip-pic18.json",
+      "count": 172,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_Microchip_PIC24",
+      "slug": "mcu-microchip-pic24",
+      "file": "tables/mcu-microchip-pic24.json",
+      "count": 7,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_Microchip_PIC32",
+      "slug": "mcu-microchip-pic32",
+      "file": "tables/mcu-microchip-pic32.json",
+      "count": 17,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_Microchip_SAMA",
+      "slug": "mcu-microchip-sama",
+      "file": "tables/mcu-microchip-sama.json",
+      "count": 2,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_Microchip_SAMD",
+      "slug": "mcu-microchip-samd",
+      "file": "tables/mcu-microchip-samd.json",
+      "count": 87,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_Microchip_SAME",
+      "slug": "mcu-microchip-same",
+      "file": "tables/mcu-microchip-same.json",
+      "count": 16,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_Microchip_SAML",
+      "slug": "mcu-microchip-saml",
+      "file": "tables/mcu-microchip-saml.json",
+      "count": 20,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_Microchip_SAMV",
+      "slug": "mcu-microchip-samv",
+      "file": "tables/mcu-microchip-samv.json",
+      "count": 3,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_Module",
+      "slug": "mcu-module",
+      "file": "tables/mcu-module.json",
+      "count": 64,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_Nordic",
+      "slug": "mcu-nordic",
+      "file": "tables/mcu-nordic.json",
+      "count": 12,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_NXP_ColdFire",
+      "slug": "mcu-nxp-coldfire",
+      "file": "tables/mcu-nxp-coldfire.json",
+      "count": 6,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_NXP_HC11",
+      "slug": "mcu-nxp-hc11",
+      "file": "tables/mcu-nxp-hc11.json",
+      "count": 10,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_NXP_HC12",
+      "slug": "mcu-nxp-hc12",
+      "file": "tables/mcu-nxp-hc12.json",
+      "count": 2,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_NXP_HCS12",
+      "slug": "mcu-nxp-hcs12",
+      "file": "tables/mcu-nxp-hcs12.json",
+      "count": 1,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_NXP_Kinetis",
+      "slug": "mcu-nxp-kinetis",
+      "file": "tables/mcu-nxp-kinetis.json",
+      "count": 155,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_NXP_LPC",
+      "slug": "mcu-nxp-lpc",
+      "file": "tables/mcu-nxp-lpc.json",
+      "count": 106,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_NXP_MAC7100",
+      "slug": "mcu-nxp-mac7100",
+      "file": "tables/mcu-nxp-mac7100.json",
+      "count": 2,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_NXP_MCore",
+      "slug": "mcu-nxp-mcore",
+      "file": "tables/mcu-nxp-mcore.json",
+      "count": 1,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_NXP_NTAG",
+      "slug": "mcu-nxp-ntag",
+      "file": "tables/mcu-nxp-ntag.json",
+      "count": 1,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_NXP_S08",
+      "slug": "mcu-nxp-s08",
+      "file": "tables/mcu-nxp-s08.json",
+      "count": 189,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_Parallax",
+      "slug": "mcu-parallax",
+      "file": "tables/mcu-parallax.json",
+      "count": 3,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_Puya",
+      "slug": "mcu-puya",
+      "file": "tables/mcu-puya.json",
+      "count": 2,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_RaspberryPi",
+      "slug": "mcu-raspberrypi",
+      "file": "tables/mcu-raspberrypi.json",
+      "count": 5,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_Renesas_Synergy_S1",
+      "slug": "mcu-renesas-synergy-s1",
+      "file": "tables/mcu-renesas-synergy-s1.json",
+      "count": 1,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_SiFive",
+      "slug": "mcu-sifive",
+      "file": "tables/mcu-sifive.json",
+      "count": 3,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_SiliconLabs",
+      "slug": "mcu-siliconlabs",
+      "file": "tables/mcu-siliconlabs.json",
+      "count": 48,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_ST_STM32C0",
+      "slug": "mcu-st-stm32c0",
+      "file": "tables/mcu-st-stm32c0.json",
+      "count": 57,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_ST_STM32F0",
+      "slug": "mcu-st-stm32f0",
+      "file": "tables/mcu-st-stm32f0.json",
+      "count": 133,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_ST_STM32F1",
+      "slug": "mcu-st-stm32f1",
+      "file": "tables/mcu-st-stm32f1.json",
+      "count": 178,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_ST_STM32F2",
+      "slug": "mcu-st-stm32f2",
+      "file": "tables/mcu-st-stm32f2.json",
+      "count": 62,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_ST_STM32F3",
+      "slug": "mcu-st-stm32f3",
+      "file": "tables/mcu-st-stm32f3.json",
+      "count": 126,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_ST_STM32F4",
+      "slug": "mcu-st-stm32f4",
+      "file": "tables/mcu-st-stm32f4.json",
+      "count": 300,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_ST_STM32F7",
+      "slug": "mcu-st-stm32f7",
+      "file": "tables/mcu-st-stm32f7.json",
+      "count": 156,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_ST_STM32G0",
+      "slug": "mcu-st-stm32g0",
+      "file": "tables/mcu-st-stm32g0.json",
+      "count": 228,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_ST_STM32G4",
+      "slug": "mcu-st-stm32g4",
+      "file": "tables/mcu-st-stm32g4.json",
+      "count": 165,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_ST_STM32H5",
+      "slug": "mcu-st-stm32h5",
+      "file": "tables/mcu-st-stm32h5.json",
+      "count": 73,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_ST_STM32H7",
+      "slug": "mcu-st-stm32h7",
+      "file": "tables/mcu-st-stm32h7.json",
+      "count": 225,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_ST_STM32L0",
+      "slug": "mcu-st-stm32l0",
+      "file": "tables/mcu-st-stm32l0.json",
+      "count": 245,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_ST_STM32L1",
+      "slug": "mcu-st-stm32l1",
+      "file": "tables/mcu-st-stm32l1.json",
+      "count": 158,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_ST_STM32L4",
+      "slug": "mcu-st-stm32l4",
+      "file": "tables/mcu-st-stm32l4.json",
+      "count": 320,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_ST_STM32L5",
+      "slug": "mcu-st-stm32l5",
+      "file": "tables/mcu-st-stm32l5.json",
+      "count": 44,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_ST_STM32MP1",
+      "slug": "mcu-st-stm32mp1",
+      "file": "tables/mcu-st-stm32mp1.json",
+      "count": 84,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_ST_STM32U0",
+      "slug": "mcu-st-stm32u0",
+      "file": "tables/mcu-st-stm32u0.json",
+      "count": 48,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_ST_STM32U5",
+      "slug": "mcu-st-stm32u5",
+      "file": "tables/mcu-st-stm32u5.json",
+      "count": 162,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_ST_STM32WB",
+      "slug": "mcu-st-stm32wb",
+      "file": "tables/mcu-st-stm32wb.json",
+      "count": 40,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_ST_STM32WL",
+      "slug": "mcu-st-stm32wl",
+      "file": "tables/mcu-st-stm32wl.json",
+      "count": 16,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_ST_STM8",
+      "slug": "mcu-st-stm8",
+      "file": "tables/mcu-st-stm8.json",
+      "count": 36,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_STC",
+      "slug": "mcu-stc",
+      "file": "tables/mcu-stc.json",
+      "count": 10,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_Texas_MSP430",
+      "slug": "mcu-texas-msp430",
+      "file": "tables/mcu-texas-msp430.json",
+      "count": 361,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_Texas_SimpleLink",
+      "slug": "mcu-texas-simplelink",
+      "file": "tables/mcu-texas-simplelink.json",
+      "count": 1,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_Texas",
+      "slug": "mcu-texas",
+      "file": "tables/mcu-texas.json",
+      "count": 28,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_Trident",
+      "slug": "mcu-trident",
+      "file": "tables/mcu-trident.json",
+      "count": 1,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "MCU_WCH_RiscV",
+      "slug": "mcu-wch-riscv",
+      "file": "tables/mcu-wch-riscv.json",
+      "count": 15,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Mechanical",
+      "slug": "mechanical",
+      "file": "tables/mechanical.json",
+      "count": 6,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Memory_EEPROM",
+      "slug": "memory-eeprom",
+      "file": "tables/memory-eeprom.json",
+      "count": 100,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Memory_EPROM",
+      "slug": "memory-eprom",
+      "file": "tables/memory-eprom.json",
+      "count": 13,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Memory_Flash",
+      "slug": "memory-flash",
+      "file": "tables/memory-flash.json",
+      "count": 64,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Memory_NVRAM",
+      "slug": "memory-nvram",
+      "file": "tables/memory-nvram.json",
+      "count": 32,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Memory_RAM",
+      "slug": "memory-ram",
+      "file": "tables/memory-ram.json",
+      "count": 102,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Memory_ROM",
+      "slug": "memory-rom",
+      "file": "tables/memory-rom.json",
+      "count": 2,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Memory_UniqueID",
+      "slug": "memory-uniqueid",
+      "file": "tables/memory-uniqueid.json",
+      "count": 2,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Motor",
+      "slug": "motor",
+      "file": "tables/motor.json",
+      "count": 23,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Oscillator",
+      "slug": "oscillator",
+      "file": "tables/oscillator.json",
+      "count": 121,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Potentiometer_Digital",
+      "slug": "potentiometer-digital",
+      "file": "tables/potentiometer-digital.json",
+      "count": 65,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Power_Management",
+      "slug": "power-management",
+      "file": "tables/power-management.json",
+      "count": 286,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Power_Protection",
+      "slug": "power-protection",
+      "file": "tables/power-protection.json",
+      "count": 144,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Power_Supervisor",
+      "slug": "power-supervisor",
+      "file": "tables/power-supervisor.json",
+      "count": 94,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "power",
+      "slug": "power",
+      "file": "tables/power.json",
+      "count": 102,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Reference_Current",
+      "slug": "reference-current",
+      "file": "tables/reference-current.json",
+      "count": 12,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Reference_Voltage",
+      "slug": "reference-voltage",
+      "file": "tables/reference-voltage.json",
+      "count": 355,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Regulator_Controller",
+      "slug": "regulator-controller",
+      "file": "tables/regulator-controller.json",
+      "count": 154,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Regulator_Current",
+      "slug": "regulator-current",
+      "file": "tables/regulator-current.json",
+      "count": 2,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Regulator_Linear",
+      "slug": "regulator-linear",
+      "file": "tables/regulator-linear.json",
+      "count": 1639,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Regulator_SwitchedCapacitor",
+      "slug": "regulator-switchedcapacitor",
+      "file": "tables/regulator-switchedcapacitor.json",
+      "count": 40,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Regulator_Switching",
+      "slug": "regulator-switching",
+      "file": "tables/regulator-switching.json",
+      "count": 1074,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Relay_SolidState",
+      "slug": "relay-solidstate",
+      "file": "tables/relay-solidstate.json",
+      "count": 120,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Relay",
+      "slug": "relay",
+      "file": "tables/relay.json",
+      "count": 260,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "RF_AM_FM",
+      "slug": "rf-am-fm",
+      "file": "tables/rf-am-fm.json",
+      "count": 13,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "RF_Amplifier",
+      "slug": "rf-amplifier",
+      "file": "tables/rf-amplifier.json",
+      "count": 78,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "RF_Bluetooth",
+      "slug": "rf-bluetooth",
+      "file": "tables/rf-bluetooth.json",
+      "count": 14,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "RF_Filter",
+      "slug": "rf-filter",
+      "file": "tables/rf-filter.json",
+      "count": 201,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "RF_GPS",
+      "slug": "rf-gps",
+      "file": "tables/rf-gps.json",
+      "count": 26,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "RF_GSM",
+      "slug": "rf-gsm",
+      "file": "tables/rf-gsm.json",
+      "count": 22,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "RF_Mixer",
+      "slug": "rf-mixer",
+      "file": "tables/rf-mixer.json",
+      "count": 8,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "RF_Module",
+      "slug": "rf-module",
+      "file": "tables/rf-module.json",
+      "count": 85,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "RF_NFC",
+      "slug": "rf-nfc",
+      "file": "tables/rf-nfc.json",
+      "count": 9,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "RF_RFID",
+      "slug": "rf-rfid",
+      "file": "tables/rf-rfid.json",
+      "count": 2,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "RF_Switch",
+      "slug": "rf-switch",
+      "file": "tables/rf-switch.json",
+      "count": 31,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "RF_WiFi",
+      "slug": "rf-wifi",
+      "file": "tables/rf-wifi.json",
+      "count": 2,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "RF_ZigBee",
+      "slug": "rf-zigbee",
+      "file": "tables/rf-zigbee.json",
+      "count": 8,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "RF",
+      "slug": "rf",
+      "file": "tables/rf.json",
+      "count": 66,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Security",
+      "slug": "security",
+      "file": "tables/security.json",
+      "count": 7,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Sensor_Audio",
+      "slug": "sensor-audio",
+      "file": "tables/sensor-audio.json",
+      "count": 8,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Sensor_Current",
+      "slug": "sensor-current",
+      "file": "tables/sensor-current.json",
+      "count": 261,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Sensor_Distance",
+      "slug": "sensor-distance",
+      "file": "tables/sensor-distance.json",
+      "count": 5,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Sensor_Energy",
+      "slug": "sensor-energy",
+      "file": "tables/sensor-energy.json",
+      "count": 46,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Sensor_Gas",
+      "slug": "sensor-gas",
+      "file": "tables/sensor-gas.json",
+      "count": 15,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Sensor_Humidity",
+      "slug": "sensor-humidity",
+      "file": "tables/sensor-humidity.json",
+      "count": 15,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Sensor_Magnetic",
+      "slug": "sensor-magnetic",
+      "file": "tables/sensor-magnetic.json",
+      "count": 76,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Sensor_Motion",
+      "slug": "sensor-motion",
+      "file": "tables/sensor-motion.json",
+      "count": 35,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Sensor_Optical",
+      "slug": "sensor-optical",
+      "file": "tables/sensor-optical.json",
+      "count": 75,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Sensor_Pressure",
+      "slug": "sensor-pressure",
+      "file": "tables/sensor-pressure.json",
+      "count": 27,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Sensor_Proximity",
+      "slug": "sensor-proximity",
+      "file": "tables/sensor-proximity.json",
+      "count": 36,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Sensor_Temperature",
+      "slug": "sensor-temperature",
+      "file": "tables/sensor-temperature.json",
+      "count": 120,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Sensor_Touch",
+      "slug": "sensor-touch",
+      "file": "tables/sensor-touch.json",
+      "count": 24,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Sensor_Voltage",
+      "slug": "sensor-voltage",
+      "file": "tables/sensor-voltage.json",
+      "count": 1,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Sensor",
+      "slug": "sensor",
+      "file": "tables/sensor.json",
+      "count": 16,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Simulation_SPICE",
+      "slug": "simulation-spice",
+      "file": "tables/simulation-spice.json",
+      "count": 42,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Switch",
+      "slug": "switch",
+      "file": "tables/switch.json",
+      "count": 80,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Timer_PLL",
+      "slug": "timer-pll",
+      "file": "tables/timer-pll.json",
+      "count": 21,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Timer_RTC",
+      "slug": "timer-rtc",
+      "file": "tables/timer-rtc.json",
+      "count": 49,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Timer",
+      "slug": "timer",
+      "file": "tables/timer.json",
+      "count": 69,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Transformer",
+      "slug": "transformer",
+      "file": "tables/transformer.json",
+      "count": 117,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Transistor_Array",
+      "slug": "transistor-array",
+      "file": "tables/transistor-array.json",
+      "count": 26,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Transistor_BJT",
+      "slug": "transistor-bjt",
+      "file": "tables/transistor-bjt.json",
+      "count": 391,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Transistor_FET_Other",
+      "slug": "transistor-fet-other",
+      "file": "tables/transistor-fet-other.json",
+      "count": 17,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Transistor_FET",
+      "slug": "transistor-fet",
+      "file": "tables/transistor-fet.json",
+      "count": 608,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Transistor_IGBT",
+      "slug": "transistor-igbt",
+      "file": "tables/transistor-igbt.json",
+      "count": 2,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Transistor_Power_Module",
+      "slug": "transistor-power-module",
+      "file": "tables/transistor-power-module.json",
+      "count": 35,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Triac_Thyristor",
+      "slug": "triac-thyristor",
+      "file": "tables/triac-thyristor.json",
+      "count": 52,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Valve",
+      "slug": "valve",
+      "file": "tables/valve.json",
+      "count": 24,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "Video",
+      "slug": "video",
+      "file": "tables/video.json",
+      "count": 39,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    }
+  ],
+  "symbols": {
+    "4xxx_IEEE": {
+      "count": 99,
+      "files": [
+        "symbols/4xxx-ieee.json"
+      ]
+    },
+    "4xxx": {
+      "count": 52,
+      "files": [
+        "symbols/4xxx.json"
+      ]
+    },
+    "74xGxx": {
+      "count": 174,
+      "files": [
+        "symbols/74xgxx.json"
+      ]
+    },
+    "74xx_IEEE": {
+      "count": 185,
+      "files": [
+        "symbols/74xx-ieee.json"
+      ]
+    },
+    "74xx": {
+      "count": 277,
+      "files": [
+        "symbols/74xx.json"
+      ]
+    },
+    "Amplifier_Audio": {
+      "count": 107,
+      "files": [
+        "symbols/amplifier-audio.json"
+      ]
+    },
+    "Amplifier_Buffer": {
+      "count": 12,
+      "files": [
+        "symbols/amplifier-buffer.json"
+      ]
+    },
+    "Amplifier_Current": {
+      "count": 152,
+      "files": [
+        "symbols/amplifier-current.json"
+      ]
+    },
+    "Amplifier_Difference": {
+      "count": 18,
+      "files": [
+        "symbols/amplifier-difference.json"
+      ]
+    },
+    "Amplifier_Instrumentation": {
+      "count": 42,
+      "files": [
+        "symbols/amplifier-instrumentation.json"
+      ]
+    },
+    "Amplifier_Operational": {
+      "count": 436,
+      "files": [
+        "symbols/amplifier-operational.json"
+      ]
+    },
+    "Amplifier_Video": {
+      "count": 3,
+      "files": [
+        "symbols/amplifier-video.json"
+      ]
+    },
+    "Analog_ADC": {
+      "count": 189,
+      "files": [
+        "symbols/analog-adc.json"
+      ]
+    },
+    "Analog_DAC": {
+      "count": 156,
+      "files": [
+        "symbols/analog-dac.json"
+      ]
+    },
+    "Analog_Switch": {
+      "count": 174,
+      "files": [
+        "symbols/analog-switch.json"
+      ]
+    },
+    "Analog": {
+      "count": 22,
+      "files": [
+        "symbols/analog.json"
+      ]
+    },
+    "Audio": {
+      "count": 118,
+      "files": [
+        "symbols/audio.json"
+      ]
+    },
+    "Auxiliary_Items": {
+      "count": 23,
+      "files": [
+        "symbols/auxiliary-items.json"
+      ]
+    },
+    "Battery_Management": {
+      "count": 164,
+      "files": [
+        "symbols/battery-management.json"
+      ]
+    },
+    "Buffer": {
+      "count": 2,
+      "files": [
+        "symbols/buffer.json"
+      ]
+    },
+    "Comparator": {
+      "count": 61,
+      "files": [
+        "symbols/comparator.json"
+      ]
+    },
+    "Connector_Audio": {
+      "count": 233,
+      "files": [
+        "symbols/connector-audio.json"
+      ]
+    },
+    "Connector_Generic_MountingPin": {
+      "count": 334,
+      "files": [
+        "symbols/connector-generic-mountingpin.json"
+      ]
+    },
+    "Connector_Generic_Shielded": {
+      "count": 335,
+      "files": [
+        "symbols/connector-generic-shielded.json"
+      ]
+    },
+    "Connector_Generic": {
+      "count": 334,
+      "files": [
+        "symbols/connector-generic.json"
+      ]
+    },
+    "Connector": {
+      "count": 401,
+      "files": [
+        "symbols/connector.json"
+      ]
+    },
+    "Converter_ACDC": {
+      "count": 242,
+      "files": [
+        "symbols/converter-acdc.json"
+      ]
+    },
+    "Converter_DCDC_Isolated": {
+      "count": 1174,
+      "files": [
+        "symbols/converter-dcdc-isolated.json"
+      ]
+    },
+    "Converter_DCDC": {
+      "count": 181,
+      "files": [
+        "symbols/converter-dcdc.json"
+      ]
+    },
+    "CPLD_Altera": {
+      "count": 26,
+      "files": [
+        "symbols/cpld-altera.json"
+      ]
+    },
+    "CPLD_Microchip": {
+      "count": 8,
+      "files": [
+        "symbols/cpld-microchip.json"
+      ]
+    },
+    "CPLD_Renesas": {
+      "count": 5,
+      "files": [
+        "symbols/cpld-renesas.json"
+      ]
+    },
+    "CPLD_Xilinx": {
+      "count": 22,
+      "files": [
+        "symbols/cpld-xilinx.json"
+      ]
+    },
+    "CPU_NXP_6800": {
+      "count": 12,
+      "files": [
+        "symbols/cpu-nxp-6800.json"
+      ]
+    },
+    "CPU_NXP_68000": {
+      "count": 6,
+      "files": [
+        "symbols/cpu-nxp-68000.json"
+      ]
+    },
+    "CPU_NXP_IMX": {
+      "count": 18,
+      "files": [
+        "symbols/cpu-nxp-imx.json"
+      ]
+    },
+    "CPU_PowerPC": {
+      "count": 1,
+      "files": [
+        "symbols/cpu-powerpc.json"
+      ]
+    },
+    "CPU": {
+      "count": 8,
+      "files": [
+        "symbols/cpu.json"
+      ]
+    },
+    "Device": {
+      "count": 537,
+      "files": [
+        "symbols/device.json"
+      ]
+    },
+    "Diode_Bridge": {
+      "count": 214,
+      "files": [
+        "symbols/diode-bridge.json"
+      ]
+    },
+    "Diode_Laser": {
+      "count": 5,
+      "files": [
+        "symbols/diode-laser.json"
+      ]
+    },
+    "Diode": {
+      "count": 763,
+      "files": [
+        "symbols/diode.json"
+      ]
+    },
+    "Display_Character": {
+      "count": 130,
+      "files": [
+        "symbols/display-character.json"
+      ]
+    },
+    "Display_Graphic": {
+      "count": 40,
+      "files": [
+        "symbols/display-graphic.json"
+      ]
+    },
+    "Driver_Display": {
+      "count": 15,
+      "files": [
+        "symbols/driver-display.json"
+      ]
+    },
+    "Driver_FET": {
+      "count": 217,
+      "files": [
+        "symbols/driver-fet.json"
+      ]
+    },
+    "Driver_LED": {
+      "count": 131,
+      "files": [
+        "symbols/driver-led.json"
+      ]
+    },
+    "Driver_Motor": {
+      "count": 100,
+      "files": [
+        "symbols/driver-motor.json"
+      ]
+    },
+    "Driver": {
+      "count": 10,
+      "files": [
+        "symbols/driver.json"
+      ]
+    },
+    "DSP_AnalogDevices": {
+      "count": 5,
+      "files": [
+        "symbols/dsp-analogdevices.json"
+      ]
+    },
+    "DSP_Freescale": {
+      "count": 1,
+      "files": [
+        "symbols/dsp-freescale.json"
+      ]
+    },
+    "DSP_Microchip_DSPIC33": {
+      "count": 19,
+      "files": [
+        "symbols/dsp-microchip-dspic33.json"
+      ]
+    },
+    "DSP_Motorola": {
+      "count": 1,
+      "files": [
+        "symbols/dsp-motorola.json"
+      ]
+    },
+    "DSP_Texas": {
+      "count": 1,
+      "files": [
+        "symbols/dsp-texas.json"
+      ]
+    },
+    "Fiber_Optic": {
+      "count": 2,
+      "files": [
+        "symbols/fiber-optic.json"
+      ]
+    },
+    "Filter": {
+      "count": 141,
+      "files": [
+        "symbols/filter.json"
+      ]
+    },
+    "FPGA_Altera_MAX10": {
+      "count": 2,
+      "files": [
+        "symbols/fpga-altera-max10.json"
+      ]
+    },
+    "FPGA_CologneChip_GateMate": {
+      "count": 1,
+      "files": [
+        "symbols/fpga-colognechip-gatemate.json"
+      ]
+    },
+    "FPGA_Efinix_Trion": {
+      "count": 1,
+      "files": [
+        "symbols/fpga-efinix-trion.json"
+      ]
+    },
+    "FPGA_Lattice": {
+      "count": 25,
+      "files": [
+        "symbols/fpga-lattice.json"
+      ]
+    },
+    "FPGA_Microsemi": {
+      "count": 18,
+      "files": [
+        "symbols/fpga-microsemi.json"
+      ]
+    },
+    "FPGA_Xilinx_Artix7": {
+      "count": 27,
+      "files": [
+        "symbols/fpga-xilinx-artix7.json"
+      ]
+    },
+    "FPGA_Xilinx_Kintex7": {
+      "count": 18,
+      "files": [
+        "symbols/fpga-xilinx-kintex7.json"
+      ]
+    },
+    "FPGA_Xilinx_Spartan6": {
+      "count": 45,
+      "files": [
+        "symbols/fpga-xilinx-spartan6.json"
+      ]
+    },
+    "FPGA_Xilinx_Virtex5": {
+      "count": 41,
+      "files": [
+        "symbols/fpga-xilinx-virtex5.json"
+      ]
+    },
+    "FPGA_Xilinx_Virtex6": {
+      "count": 28,
+      "files": [
+        "symbols/fpga-xilinx-virtex6.json"
+      ]
+    },
+    "FPGA_Xilinx_Virtex7": {
+      "count": 34,
+      "files": [
+        "symbols/fpga-xilinx-virtex7.json"
+      ]
+    },
+    "FPGA_Xilinx": {
+      "count": 34,
+      "files": [
+        "symbols/fpga-xilinx.json"
+      ]
+    },
+    "GPU": {
+      "count": 3,
+      "files": [
+        "symbols/gpu.json"
+      ]
+    },
+    "Graphic": {
+      "count": 34,
+      "files": [
+        "symbols/graphic.json"
+      ]
+    },
+    "Interface_CAN_LIN": {
+      "count": 98,
+      "files": [
+        "symbols/interface-can-lin.json"
+      ]
+    },
+    "Interface_CurrentLoop": {
+      "count": 3,
+      "files": [
+        "symbols/interface-currentloop.json"
+      ]
+    },
+    "Interface_Ethernet": {
+      "count": 36,
+      "files": [
+        "symbols/interface-ethernet.json"
+      ]
+    },
+    "Interface_Expansion": {
+      "count": 111,
+      "files": [
+        "symbols/interface-expansion.json"
+      ]
+    },
+    "Interface_HDMI": {
+      "count": 2,
+      "files": [
+        "symbols/interface-hdmi.json"
+      ]
+    },
+    "Interface_HID": {
+      "count": 5,
+      "files": [
+        "symbols/interface-hid.json"
+      ]
+    },
+    "Interface_LineDriver": {
+      "count": 16,
+      "files": [
+        "symbols/interface-linedriver.json"
+      ]
+    },
+    "Interface_Optical": {
+      "count": 43,
+      "files": [
+        "symbols/interface-optical.json"
+      ]
+    },
+    "Interface_Telecom": {
+      "count": 3,
+      "files": [
+        "symbols/interface-telecom.json"
+      ]
+    },
+    "Interface_UART": {
+      "count": 168,
+      "files": [
+        "symbols/interface-uart.json"
+      ]
+    },
+    "Interface_USB": {
+      "count": 145,
+      "files": [
+        "symbols/interface-usb.json"
+      ]
+    },
+    "Interface": {
+      "count": 116,
+      "files": [
+        "symbols/interface.json"
+      ]
+    },
+    "Isolator_Analog": {
+      "count": 18,
+      "files": [
+        "symbols/isolator-analog.json"
+      ]
+    },
+    "Isolator": {
+      "count": 432,
+      "files": [
+        "symbols/isolator.json"
+      ]
+    },
+    "Jumper": {
+      "count": 11,
+      "files": [
+        "symbols/jumper.json"
+      ]
+    },
+    "LED": {
+      "count": 64,
+      "files": [
+        "symbols/led.json"
+      ]
+    },
+    "Logic_LevelTranslator": {
+      "count": 61,
+      "files": [
+        "symbols/logic-leveltranslator.json"
+      ]
+    },
+    "Logic_Programmable": {
+      "count": 16,
+      "files": [
+        "symbols/logic-programmable.json"
+      ]
+    },
+    "MCU_AnalogDevices": {
+      "count": 3,
+      "files": [
+        "symbols/mcu-analogdevices.json"
+      ]
+    },
+    "MCU_Cypress": {
+      "count": 36,
+      "files": [
+        "symbols/mcu-cypress.json"
+      ]
+    },
+    "MCU_Dialog": {
+      "count": 2,
+      "files": [
+        "symbols/mcu-dialog.json"
+      ]
+    },
+    "MCU_Espressif": {
+      "count": 7,
+      "files": [
+        "symbols/mcu-espressif.json"
+      ]
+    },
+    "MCU_Intel": {
+      "count": 31,
+      "files": [
+        "symbols/mcu-intel.json"
+      ]
+    },
+    "MCU_Microchip_8051": {
+      "count": 15,
+      "files": [
+        "symbols/mcu-microchip-8051.json"
+      ]
+    },
+    "MCU_Microchip_ATmega": {
+      "count": 440,
+      "files": [
+        "symbols/mcu-microchip-atmega.json"
+      ]
+    },
+    "MCU_Microchip_ATtiny": {
+      "count": 223,
+      "files": [
+        "symbols/mcu-microchip-attiny.json"
+      ]
+    },
+    "MCU_Microchip_AVR_Dx": {
+      "count": 50,
+      "files": [
+        "symbols/mcu-microchip-avr-dx.json"
+      ]
+    },
+    "MCU_Microchip_AVR": {
+      "count": 19,
+      "files": [
+        "symbols/mcu-microchip-avr.json"
+      ]
+    },
+    "MCU_Microchip_PIC10": {
+      "count": 24,
+      "files": [
+        "symbols/mcu-microchip-pic10.json"
+      ]
+    },
+    "MCU_Microchip_PIC12": {
+      "count": 114,
+      "files": [
+        "symbols/mcu-microchip-pic12.json"
+      ]
+    },
+    "MCU_Microchip_PIC16": {
+      "count": 260,
+      "files": [
+        "symbols/mcu-microchip-pic16.json"
+      ]
+    },
+    "MCU_Microchip_PIC18": {
+      "count": 172,
+      "files": [
+        "symbols/mcu-microchip-pic18.json"
+      ]
+    },
+    "MCU_Microchip_PIC24": {
+      "count": 7,
+      "files": [
+        "symbols/mcu-microchip-pic24.json"
+      ]
+    },
+    "MCU_Microchip_PIC32": {
+      "count": 17,
+      "files": [
+        "symbols/mcu-microchip-pic32.json"
+      ]
+    },
+    "MCU_Microchip_SAMA": {
+      "count": 2,
+      "files": [
+        "symbols/mcu-microchip-sama.json"
+      ]
+    },
+    "MCU_Microchip_SAMD": {
+      "count": 87,
+      "files": [
+        "symbols/mcu-microchip-samd.json"
+      ]
+    },
+    "MCU_Microchip_SAME": {
+      "count": 16,
+      "files": [
+        "symbols/mcu-microchip-same.json"
+      ]
+    },
+    "MCU_Microchip_SAML": {
+      "count": 20,
+      "files": [
+        "symbols/mcu-microchip-saml.json"
+      ]
+    },
+    "MCU_Microchip_SAMV": {
+      "count": 3,
+      "files": [
+        "symbols/mcu-microchip-samv.json"
+      ]
+    },
+    "MCU_Module": {
+      "count": 64,
+      "files": [
+        "symbols/mcu-module.json"
+      ]
+    },
+    "MCU_Nordic": {
+      "count": 12,
+      "files": [
+        "symbols/mcu-nordic.json"
+      ]
+    },
+    "MCU_NXP_ColdFire": {
+      "count": 6,
+      "files": [
+        "symbols/mcu-nxp-coldfire.json"
+      ]
+    },
+    "MCU_NXP_HC11": {
+      "count": 10,
+      "files": [
+        "symbols/mcu-nxp-hc11.json"
+      ]
+    },
+    "MCU_NXP_HC12": {
+      "count": 2,
+      "files": [
+        "symbols/mcu-nxp-hc12.json"
+      ]
+    },
+    "MCU_NXP_HCS12": {
+      "count": 1,
+      "files": [
+        "symbols/mcu-nxp-hcs12.json"
+      ]
+    },
+    "MCU_NXP_Kinetis": {
+      "count": 155,
+      "files": [
+        "symbols/mcu-nxp-kinetis.json"
+      ]
+    },
+    "MCU_NXP_LPC": {
+      "count": 106,
+      "files": [
+        "symbols/mcu-nxp-lpc.json"
+      ]
+    },
+    "MCU_NXP_MAC7100": {
+      "count": 2,
+      "files": [
+        "symbols/mcu-nxp-mac7100.json"
+      ]
+    },
+    "MCU_NXP_MCore": {
+      "count": 1,
+      "files": [
+        "symbols/mcu-nxp-mcore.json"
+      ]
+    },
+    "MCU_NXP_NTAG": {
+      "count": 1,
+      "files": [
+        "symbols/mcu-nxp-ntag.json"
+      ]
+    },
+    "MCU_NXP_S08": {
+      "count": 189,
+      "files": [
+        "symbols/mcu-nxp-s08.json"
+      ]
+    },
+    "MCU_Parallax": {
+      "count": 3,
+      "files": [
+        "symbols/mcu-parallax.json"
+      ]
+    },
+    "MCU_Puya": {
+      "count": 2,
+      "files": [
+        "symbols/mcu-puya.json"
+      ]
+    },
+    "MCU_RaspberryPi": {
+      "count": 5,
+      "files": [
+        "symbols/mcu-raspberrypi.json"
+      ]
+    },
+    "MCU_Renesas_Synergy_S1": {
+      "count": 1,
+      "files": [
+        "symbols/mcu-renesas-synergy-s1.json"
+      ]
+    },
+    "MCU_SiFive": {
+      "count": 3,
+      "files": [
+        "symbols/mcu-sifive.json"
+      ]
+    },
+    "MCU_SiliconLabs": {
+      "count": 48,
+      "files": [
+        "symbols/mcu-siliconlabs.json"
+      ]
+    },
+    "MCU_ST_STM32C0": {
+      "count": 57,
+      "files": [
+        "symbols/mcu-st-stm32c0.json"
+      ]
+    },
+    "MCU_ST_STM32F0": {
+      "count": 133,
+      "files": [
+        "symbols/mcu-st-stm32f0.json"
+      ]
+    },
+    "MCU_ST_STM32F1": {
+      "count": 178,
+      "files": [
+        "symbols/mcu-st-stm32f1.json"
+      ]
+    },
+    "MCU_ST_STM32F2": {
+      "count": 62,
+      "files": [
+        "symbols/mcu-st-stm32f2.json"
+      ]
+    },
+    "MCU_ST_STM32F3": {
+      "count": 126,
+      "files": [
+        "symbols/mcu-st-stm32f3.json"
+      ]
+    },
+    "MCU_ST_STM32F4": {
+      "count": 300,
+      "files": [
+        "symbols/mcu-st-stm32f4.json"
+      ]
+    },
+    "MCU_ST_STM32F7": {
+      "count": 156,
+      "files": [
+        "symbols/mcu-st-stm32f7.json"
+      ]
+    },
+    "MCU_ST_STM32G0": {
+      "count": 228,
+      "files": [
+        "symbols/mcu-st-stm32g0.json"
+      ]
+    },
+    "MCU_ST_STM32G4": {
+      "count": 165,
+      "files": [
+        "symbols/mcu-st-stm32g4.json"
+      ]
+    },
+    "MCU_ST_STM32H5": {
+      "count": 73,
+      "files": [
+        "symbols/mcu-st-stm32h5.json"
+      ]
+    },
+    "MCU_ST_STM32H7": {
+      "count": 225,
+      "files": [
+        "symbols/mcu-st-stm32h7.json"
+      ]
+    },
+    "MCU_ST_STM32L0": {
+      "count": 245,
+      "files": [
+        "symbols/mcu-st-stm32l0.json"
+      ]
+    },
+    "MCU_ST_STM32L1": {
+      "count": 158,
+      "files": [
+        "symbols/mcu-st-stm32l1.json"
+      ]
+    },
+    "MCU_ST_STM32L4": {
+      "count": 320,
+      "files": [
+        "symbols/mcu-st-stm32l4.json"
+      ]
+    },
+    "MCU_ST_STM32L5": {
+      "count": 44,
+      "files": [
+        "symbols/mcu-st-stm32l5.json"
+      ]
+    },
+    "MCU_ST_STM32MP1": {
+      "count": 84,
+      "files": [
+        "symbols/mcu-st-stm32mp1.json"
+      ]
+    },
+    "MCU_ST_STM32U0": {
+      "count": 48,
+      "files": [
+        "symbols/mcu-st-stm32u0.json"
+      ]
+    },
+    "MCU_ST_STM32U5": {
+      "count": 162,
+      "files": [
+        "symbols/mcu-st-stm32u5.json"
+      ]
+    },
+    "MCU_ST_STM32WB": {
+      "count": 40,
+      "files": [
+        "symbols/mcu-st-stm32wb.json"
+      ]
+    },
+    "MCU_ST_STM32WL": {
+      "count": 16,
+      "files": [
+        "symbols/mcu-st-stm32wl.json"
+      ]
+    },
+    "MCU_ST_STM8": {
+      "count": 36,
+      "files": [
+        "symbols/mcu-st-stm8.json"
+      ]
+    },
+    "MCU_STC": {
+      "count": 10,
+      "files": [
+        "symbols/mcu-stc.json"
+      ]
+    },
+    "MCU_Texas_MSP430": {
+      "count": 361,
+      "files": [
+        "symbols/mcu-texas-msp430.json"
+      ]
+    },
+    "MCU_Texas_SimpleLink": {
+      "count": 1,
+      "files": [
+        "symbols/mcu-texas-simplelink.json"
+      ]
+    },
+    "MCU_Texas": {
+      "count": 28,
+      "files": [
+        "symbols/mcu-texas.json"
+      ]
+    },
+    "MCU_Trident": {
+      "count": 1,
+      "files": [
+        "symbols/mcu-trident.json"
+      ]
+    },
+    "MCU_WCH_RiscV": {
+      "count": 15,
+      "files": [
+        "symbols/mcu-wch-riscv.json"
+      ]
+    },
+    "Mechanical": {
+      "count": 13,
+      "files": [
+        "symbols/mechanical.json"
+      ]
+    },
+    "Memory_EEPROM": {
+      "count": 100,
+      "files": [
+        "symbols/memory-eeprom.json"
+      ]
+    },
+    "Memory_EPROM": {
+      "count": 13,
+      "files": [
+        "symbols/memory-eprom.json"
+      ]
+    },
+    "Memory_Flash": {
+      "count": 64,
+      "files": [
+        "symbols/memory-flash.json"
+      ]
+    },
+    "Memory_NVRAM": {
+      "count": 32,
+      "files": [
+        "symbols/memory-nvram.json"
+      ]
+    },
+    "Memory_RAM": {
+      "count": 102,
+      "files": [
+        "symbols/memory-ram.json"
+      ]
+    },
+    "Memory_ROM": {
+      "count": 2,
+      "files": [
+        "symbols/memory-rom.json"
+      ]
+    },
+    "Memory_UniqueID": {
+      "count": 2,
+      "files": [
+        "symbols/memory-uniqueid.json"
+      ]
+    },
+    "Motor": {
+      "count": 23,
+      "files": [
+        "symbols/motor.json"
+      ]
+    },
+    "Oscillator": {
+      "count": 121,
+      "files": [
+        "symbols/oscillator.json"
+      ]
+    },
+    "Potentiometer_Digital": {
+      "count": 65,
+      "files": [
+        "symbols/potentiometer-digital.json"
+      ]
+    },
+    "Power_Management": {
+      "count": 286,
+      "files": [
+        "symbols/power-management.json"
+      ]
+    },
+    "Power_Protection": {
+      "count": 144,
+      "files": [
+        "symbols/power-protection.json"
+      ]
+    },
+    "Power_Supervisor": {
+      "count": 94,
+      "files": [
+        "symbols/power-supervisor.json"
+      ]
+    },
+    "power": {
+      "count": 102,
+      "files": [
+        "symbols/power.json"
+      ]
+    },
+    "Reference_Current": {
+      "count": 12,
+      "files": [
+        "symbols/reference-current.json"
+      ]
+    },
+    "Reference_Voltage": {
+      "count": 355,
+      "files": [
+        "symbols/reference-voltage.json"
+      ]
+    },
+    "Regulator_Controller": {
+      "count": 154,
+      "files": [
+        "symbols/regulator-controller.json"
+      ]
+    },
+    "Regulator_Current": {
+      "count": 2,
+      "files": [
+        "symbols/regulator-current.json"
+      ]
+    },
+    "Regulator_Linear": {
+      "count": 1639,
+      "files": [
+        "symbols/regulator-linear.json"
+      ]
+    },
+    "Regulator_SwitchedCapacitor": {
+      "count": 40,
+      "files": [
+        "symbols/regulator-switchedcapacitor.json"
+      ]
+    },
+    "Regulator_Switching": {
+      "count": 1074,
+      "files": [
+        "symbols/regulator-switching.json"
+      ]
+    },
+    "Relay_SolidState": {
+      "count": 120,
+      "files": [
+        "symbols/relay-solidstate.json"
+      ]
+    },
+    "Relay": {
+      "count": 260,
+      "files": [
+        "symbols/relay.json"
+      ]
+    },
+    "RF_AM_FM": {
+      "count": 13,
+      "files": [
+        "symbols/rf-am-fm.json"
+      ]
+    },
+    "RF_Amplifier": {
+      "count": 78,
+      "files": [
+        "symbols/rf-amplifier.json"
+      ]
+    },
+    "RF_Bluetooth": {
+      "count": 14,
+      "files": [
+        "symbols/rf-bluetooth.json"
+      ]
+    },
+    "RF_Filter": {
+      "count": 201,
+      "files": [
+        "symbols/rf-filter.json"
+      ]
+    },
+    "RF_GPS": {
+      "count": 26,
+      "files": [
+        "symbols/rf-gps.json"
+      ]
+    },
+    "RF_GSM": {
+      "count": 22,
+      "files": [
+        "symbols/rf-gsm.json"
+      ]
+    },
+    "RF_Mixer": {
+      "count": 8,
+      "files": [
+        "symbols/rf-mixer.json"
+      ]
+    },
+    "RF_Module": {
+      "count": 85,
+      "files": [
+        "symbols/rf-module.json"
+      ]
+    },
+    "RF_NFC": {
+      "count": 9,
+      "files": [
+        "symbols/rf-nfc.json"
+      ]
+    },
+    "RF_RFID": {
+      "count": 2,
+      "files": [
+        "symbols/rf-rfid.json"
+      ]
+    },
+    "RF_Switch": {
+      "count": 31,
+      "files": [
+        "symbols/rf-switch.json"
+      ]
+    },
+    "RF_WiFi": {
+      "count": 2,
+      "files": [
+        "symbols/rf-wifi.json"
+      ]
+    },
+    "RF_ZigBee": {
+      "count": 8,
+      "files": [
+        "symbols/rf-zigbee.json"
+      ]
+    },
+    "RF": {
+      "count": 66,
+      "files": [
+        "symbols/rf.json"
+      ]
+    },
+    "Security": {
+      "count": 7,
+      "files": [
+        "symbols/security.json"
+      ]
+    },
+    "Sensor_Audio": {
+      "count": 8,
+      "files": [
+        "symbols/sensor-audio.json"
+      ]
+    },
+    "Sensor_Current": {
+      "count": 261,
+      "files": [
+        "symbols/sensor-current.json"
+      ]
+    },
+    "Sensor_Distance": {
+      "count": 5,
+      "files": [
+        "symbols/sensor-distance.json"
+      ]
+    },
+    "Sensor_Energy": {
+      "count": 46,
+      "files": [
+        "symbols/sensor-energy.json"
+      ]
+    },
+    "Sensor_Gas": {
+      "count": 15,
+      "files": [
+        "symbols/sensor-gas.json"
+      ]
+    },
+    "Sensor_Humidity": {
+      "count": 15,
+      "files": [
+        "symbols/sensor-humidity.json"
+      ]
+    },
+    "Sensor_Magnetic": {
+      "count": 76,
+      "files": [
+        "symbols/sensor-magnetic.json"
+      ]
+    },
+    "Sensor_Motion": {
+      "count": 35,
+      "files": [
+        "symbols/sensor-motion.json"
+      ]
+    },
+    "Sensor_Optical": {
+      "count": 75,
+      "files": [
+        "symbols/sensor-optical.json"
+      ]
+    },
+    "Sensor_Pressure": {
+      "count": 27,
+      "files": [
+        "symbols/sensor-pressure.json"
+      ]
+    },
+    "Sensor_Proximity": {
+      "count": 36,
+      "files": [
+        "symbols/sensor-proximity.json"
+      ]
+    },
+    "Sensor_Temperature": {
+      "count": 120,
+      "files": [
+        "symbols/sensor-temperature.json"
+      ]
+    },
+    "Sensor_Touch": {
+      "count": 24,
+      "files": [
+        "symbols/sensor-touch.json"
+      ]
+    },
+    "Sensor_Voltage": {
+      "count": 1,
+      "files": [
+        "symbols/sensor-voltage.json"
+      ]
+    },
+    "Sensor": {
+      "count": 16,
+      "files": [
+        "symbols/sensor.json"
+      ]
+    },
+    "Simulation_SPICE": {
+      "count": 42,
+      "files": [
+        "symbols/simulation-spice.json"
+      ]
+    },
+    "Switch": {
+      "count": 80,
+      "files": [
+        "symbols/switch.json"
+      ]
+    },
+    "Timer_PLL": {
+      "count": 21,
+      "files": [
+        "symbols/timer-pll.json"
+      ]
+    },
+    "Timer_RTC": {
+      "count": 49,
+      "files": [
+        "symbols/timer-rtc.json"
+      ]
+    },
+    "Timer": {
+      "count": 69,
+      "files": [
+        "symbols/timer.json"
+      ]
+    },
+    "Transformer": {
+      "count": 117,
+      "files": [
+        "symbols/transformer.json"
+      ]
+    },
+    "Transistor_Array": {
+      "count": 26,
+      "files": [
+        "symbols/transistor-array.json"
+      ]
+    },
+    "Transistor_BJT": {
+      "count": 391,
+      "files": [
+        "symbols/transistor-bjt.json"
+      ]
+    },
+    "Transistor_FET_Other": {
+      "count": 17,
+      "files": [
+        "symbols/transistor-fet-other.json"
+      ]
+    },
+    "Transistor_FET": {
+      "count": 608,
+      "files": [
+        "symbols/transistor-fet.json"
+      ]
+    },
+    "Transistor_IGBT": {
+      "count": 2,
+      "files": [
+        "symbols/transistor-igbt.json"
+      ]
+    },
+    "Transistor_Power_Module": {
+      "count": 35,
+      "files": [
+        "symbols/transistor-power-module.json"
+      ]
+    },
+    "Triac_Thyristor": {
+      "count": 52,
+      "files": [
+        "symbols/triac-thyristor.json"
+      ]
+    },
+    "Valve": {
+      "count": 24,
+      "files": [
+        "symbols/valve.json"
+      ]
+    },
+    "Video": {
+      "count": 39,
+      "files": [
+        "symbols/video.json"
+      ]
+    }
+  },
+  "footprints": {
+    "Audio_Module": {
+      "count": 2,
+      "files": [
+        "footprints/audio-module.json"
+      ]
+    },
+    "Battery": {
+      "count": 53,
+      "files": [
+        "footprints/battery.json"
+      ]
+    },
+    "Button_Switch_Keyboard": {
+      "count": 29,
+      "files": [
+        "footprints/button-switch-keyboard.json"
+      ]
+    },
+    "Button_Switch_SMD": {
+      "count": 171,
+      "files": [
+        "footprints/button-switch-smd.json"
+      ]
+    },
+    "Button_Switch_THT": {
+      "count": 113,
+      "files": [
+        "footprints/button-switch-tht.json"
+      ]
+    },
+    "Buzzer_Beeper": {
+      "count": 35,
+      "files": [
+        "footprints/buzzer-beeper.json"
+      ]
+    },
+    "Calibration_Scale": {
+      "count": 19,
+      "files": [
+        "footprints/calibration-scale.json"
+      ]
+    },
+    "Capacitor_SMD": {
+      "count": 103,
+      "files": [
+        "footprints/capacitor-smd.json"
+      ]
+    },
+    "Capacitor_THT": {
+      "count": 384,
+      "files": [
+        "footprints/capacitor-tht.json"
+      ]
+    },
+    "Capacitor_Tantalum_SMD": {
+      "count": 56,
+      "files": [
+        "footprints/capacitor-tantalum-smd.json"
+      ]
+    },
+    "Connector": {
+      "count": 32,
+      "files": [
+        "footprints/connector.json"
+      ]
+    },
+    "Connector_AMASS": {
+      "count": 14,
+      "files": [
+        "footprints/connector-amass.json"
+      ]
+    },
+    "Connector_Amphenol": {
+      "count": 1,
+      "files": [
+        "footprints/connector-amphenol.json"
+      ]
+    },
+    "Connector_Audio": {
+      "count": 211,
+      "files": [
+        "footprints/connector-audio.json"
+      ]
+    },
+    "Connector_BarrelJack": {
+      "count": 15,
+      "files": [
+        "footprints/connector-barreljack.json"
+      ]
+    },
+    "Connector_Card": {
+      "count": 20,
+      "files": [
+        "footprints/connector-card.json"
+      ]
+    },
+    "Connector_Coaxial": {
+      "count": 37,
+      "files": [
+        "footprints/connector-coaxial.json"
+      ]
+    },
+    "Connector_DIN": {
+      "count": 94,
+      "files": [
+        "footprints/connector-din.json"
+      ]
+    },
+    "Connector_Dsub": {
+      "count": 104,
+      "files": [
+        "footprints/connector-dsub.json"
+      ]
+    },
+    "Connector_FFC-FPC": {
+      "count": 372,
+      "files": [
+        "footprints/connector-ffc-fpc.json"
+      ]
+    },
+    "Connector_Harting": {
+      "count": 33,
+      "files": [
+        "footprints/connector-harting.json"
+      ]
+    },
+    "Connector_Harwin": {
+      "count": 102,
+      "files": [
+        "footprints/connector-harwin.json"
+      ]
+    },
+    "Connector_Hirose": {
+      "count": 152,
+      "files": [
+        "footprints/connector-hirose.json"
+      ]
+    },
+    "Connector_Hirose_DF40": {
+      "count": 70,
+      "files": [
+        "footprints/connector-hirose-df40.json"
+      ]
+    },
+    "Connector_Hirose_FX8": {
+      "count": 12,
+      "files": [
+        "footprints/connector-hirose-fx8.json"
+      ]
+    },
+    "Connector_IDC": {
+      "count": 182,
+      "files": [
+        "footprints/connector-idc.json"
+      ]
+    },
+    "Connector_JAE": {
+      "count": 44,
+      "files": [
+        "footprints/connector-jae.json"
+      ]
+    },
+    "Connector_JAE_WP7B": {
+      "count": 20,
+      "files": [
+        "footprints/connector-jae-wp7b.json"
+      ]
+    },
+    "Connector_JST": {
+      "count": 558,
+      "files": [
+        "footprints/connector-jst.json"
+      ]
+    },
+    "Connector_Molex": {
+      "count": 812,
+      "files": [
+        "footprints/connector-molex.json"
+      ]
+    },
+    "Connector_Molex_Milligrid": {
+      "count": 55,
+      "files": [
+        "footprints/connector-molex-milligrid.json"
+      ]
+    },
+    "Connector_PCBEdge": {
+      "count": 125,
+      "files": [
+        "footprints/connector-pcbedge.json"
+      ]
+    },
+    "Connector_Phoenix_GMSTB": {
+      "count": 88,
+      "files": [
+        "footprints/connector-phoenix-gmstb.json"
+      ]
+    },
+    "Connector_Phoenix_MC": {
+      "count": 180,
+      "files": [
+        "footprints/connector-phoenix-mc.json"
+      ]
+    },
+    "Connector_Phoenix_MC_HighVoltage": {
+      "count": 66,
+      "files": [
+        "footprints/connector-phoenix-mc-highvoltage.json"
+      ]
+    },
+    "Connector_Phoenix_MSTB": {
+      "count": 180,
+      "files": [
+        "footprints/connector-phoenix-mstb.json"
+      ]
+    },
+    "Connector_Phoenix_SPT": {
+      "count": 69,
+      "files": [
+        "footprints/connector-phoenix-spt.json"
+      ]
+    },
+    "Connector_Pin": {
+      "count": 13,
+      "files": [
+        "footprints/connector-pin.json"
+      ]
+    },
+    "Connector_PinHeader_1.00mm": {
+      "count": 278,
+      "files": [
+        "footprints/connector-pinheader-1-00mm.json"
+      ]
+    },
+    "Connector_PinHeader_1.27mm": {
+      "count": 278,
+      "files": [
+        "footprints/connector-pinheader-1-27mm.json"
+      ]
+    },
+    "Connector_PinHeader_2.00mm": {
+      "count": 278,
+      "files": [
+        "footprints/connector-pinheader-2-00mm.json"
+      ]
+    },
+    "Connector_PinHeader_2.54mm": {
+      "count": 278,
+      "files": [
+        "footprints/connector-pinheader-2-54mm.json"
+      ]
+    },
+    "Connector_PinSocket_1.00mm": {
+      "count": 156,
+      "files": [
+        "footprints/connector-pinsocket-1-00mm.json"
+      ]
+    },
+    "Connector_PinSocket_1.27mm": {
+      "count": 246,
+      "files": [
+        "footprints/connector-pinsocket-1-27mm.json"
+      ]
+    },
+    "Connector_PinSocket_2.00mm": {
+      "count": 278,
+      "files": [
+        "footprints/connector-pinsocket-2-00mm.json"
+      ]
+    },
+    "Connector_PinSocket_2.54mm": {
+      "count": 278,
+      "files": [
+        "footprints/connector-pinsocket-2-54mm.json"
+      ]
+    },
+    "Connector_RJ": {
+      "count": 38,
+      "files": [
+        "footprints/connector-rj.json"
+      ]
+    },
+    "Connector_SATA_SAS": {
+      "count": 2,
+      "files": [
+        "footprints/connector-sata-sas.json"
+      ]
+    },
+    "Connector_Samtec": {
+      "count": 27,
+      "files": [
+        "footprints/connector-samtec.json"
+      ]
+    },
+    "Connector_Samtec_EdgeRate": {
+      "count": 60,
+      "files": [
+        "footprints/connector-samtec-edgerate.json"
+      ]
+    },
+    "Connector_Samtec_FSI": {
+      "count": 90,
+      "files": [
+        "footprints/connector-samtec-fsi.json"
+      ]
+    },
+    "Connector_Samtec_HLE_SMD": {
+      "count": 290,
+      "files": [
+        "footprints/connector-samtec-hle-smd.json"
+      ]
+    },
+    "Connector_Samtec_HLE_THT": {
+      "count": 141,
+      "files": [
+        "footprints/connector-samtec-hle-tht.json"
+      ]
+    },
+    "Connector_Samtec_HPM_THT": {
+      "count": 38,
+      "files": [
+        "footprints/connector-samtec-hpm-tht.json"
+      ]
+    },
+    "Connector_Samtec_HSEC8": {
+      "count": 133,
+      "files": [
+        "footprints/connector-samtec-hsec8.json"
+      ]
+    },
+    "Connector_Samtec_LTMM": {
+      "count": 26,
+      "files": [
+        "footprints/connector-samtec-ltmm.json"
+      ]
+    },
+    "Connector_Samtec_MicroMate": {
+      "count": 76,
+      "files": [
+        "footprints/connector-samtec-micromate.json"
+      ]
+    },
+    "Connector_Samtec_MicroPower": {
+      "count": 36,
+      "files": [
+        "footprints/connector-samtec-micropower.json"
+      ]
+    },
+    "Connector_Stocko": {
+      "count": 20,
+      "files": [
+        "footprints/connector-stocko.json"
+      ]
+    },
+    "Connector_TE-Connectivity": {
+      "count": 74,
+      "files": [
+        "footprints/connector-te-connectivity.json"
+      ]
+    },
+    "Connector_USB": {
+      "count": 75,
+      "files": [
+        "footprints/connector-usb.json"
+      ]
+    },
+    "Connector_Video": {
+      "count": 9,
+      "files": [
+        "footprints/connector-video.json"
+      ]
+    },
+    "Connector_Wago": {
+      "count": 34,
+      "files": [
+        "footprints/connector-wago.json"
+      ]
+    },
+    "Connector_Wire": {
+      "count": 330,
+      "files": [
+        "footprints/connector-wire.json"
+      ]
+    },
+    "Connector_Wuerth": {
+      "count": 46,
+      "files": [
+        "footprints/connector-wuerth.json"
+      ]
+    },
+    "Connector_Zhaoxing": {
+      "count": 9,
+      "files": [
+        "footprints/connector-zhaoxing.json"
+      ]
+    },
+    "Converter_ACDC": {
+      "count": 44,
+      "files": [
+        "footprints/converter-acdc.json"
+      ]
+    },
+    "Converter_DCDC": {
+      "count": 131,
+      "files": [
+        "footprints/converter-dcdc.json"
+      ]
+    },
+    "Crystal": {
+      "count": 192,
+      "files": [
+        "footprints/crystal.json"
+      ]
+    },
+    "Diode_SMD": {
+      "count": 83,
+      "files": [
+        "footprints/diode-smd.json"
+      ]
+    },
+    "Diode_THT": {
+      "count": 111,
+      "files": [
+        "footprints/diode-tht.json"
+      ]
+    },
+    "Display": {
+      "count": 44,
+      "files": [
+        "footprints/display.json"
+      ]
+    },
+    "Display_7Segment": {
+      "count": 53,
+      "files": [
+        "footprints/display-7segment.json"
+      ]
+    },
+    "Ferrite_THT": {
+      "count": 1,
+      "files": [
+        "footprints/ferrite-tht.json"
+      ]
+    },
+    "Fiducial": {
+      "count": 10,
+      "files": [
+        "footprints/fiducial.json"
+      ]
+    },
+    "Filter": {
+      "count": 20,
+      "files": [
+        "footprints/filter.json"
+      ]
+    },
+    "Fuse": {
+      "count": 123,
+      "files": [
+        "footprints/fuse.json"
+      ]
+    },
+    "Heatsink": {
+      "count": 31,
+      "files": [
+        "footprints/heatsink.json"
+      ]
+    },
+    "Inductor_SMD": {
+      "count": 696,
+      "files": [
+        "footprints/inductor-smd.json"
+      ]
+    },
+    "Inductor_SMD_Wurth": {
+      "count": 4,
+      "files": [
+        "footprints/inductor-smd-wurth.json"
+      ]
+    },
+    "Inductor_THT": {
+      "count": 275,
+      "files": [
+        "footprints/inductor-tht.json"
+      ]
+    },
+    "Inductor_THT_Wurth": {
+      "count": 10,
+      "files": [
+        "footprints/inductor-tht-wurth.json"
+      ]
+    },
+    "Jumper": {
+      "count": 30,
+      "files": [
+        "footprints/jumper.json"
+      ]
+    },
+    "LED_SMD": {
+      "count": 100,
+      "files": [
+        "footprints/led-smd.json"
+      ]
+    },
+    "LED_THT": {
+      "count": 81,
+      "files": [
+        "footprints/led-tht.json"
+      ]
+    },
+    "Module": {
+      "count": 47,
+      "files": [
+        "footprints/module.json"
+      ]
+    },
+    "Motors": {
+      "count": 1,
+      "files": [
+        "footprints/motors.json"
+      ]
+    },
+    "MountingEquipment": {
+      "count": 1,
+      "files": [
+        "footprints/mountingequipment.json"
+      ]
+    },
+    "MountingHole": {
+      "count": 167,
+      "files": [
+        "footprints/mountinghole.json"
+      ]
+    },
+    "Mounting_Wuerth": {
+      "count": 191,
+      "files": [
+        "footprints/mounting-wuerth.json"
+      ]
+    },
+    "NetTie": {
+      "count": 12,
+      "files": [
+        "footprints/nettie.json"
+      ]
+    },
+    "OptoDevice": {
+      "count": 103,
+      "files": [
+        "footprints/optodevice.json"
+      ]
+    },
+    "Oscillator": {
+      "count": 70,
+      "files": [
+        "footprints/oscillator.json"
+      ]
+    },
+    "Package_BGA": {
+      "count": 237,
+      "files": [
+        "footprints/package-bga.json"
+      ]
+    },
+    "Package_CSP": {
+      "count": 181,
+      "files": [
+        "footprints/package-csp.json"
+      ]
+    },
+    "Package_DFN_QFN": {
+      "count": 779,
+      "files": [
+        "footprints/package-dfn-qfn.json"
+      ]
+    },
+    "Package_DIP": {
+      "count": 281,
+      "files": [
+        "footprints/package-dip.json"
+      ]
+    },
+    "Package_DirectFET": {
+      "count": 29,
+      "files": [
+        "footprints/package-directfet.json"
+      ]
+    },
+    "Package_LCC": {
+      "count": 25,
+      "files": [
+        "footprints/package-lcc.json"
+      ]
+    },
+    "Package_LGA": {
+      "count": 41,
+      "files": [
+        "footprints/package-lga.json"
+      ]
+    },
+    "Package_QFP": {
+      "count": 102,
+      "files": [
+        "footprints/package-qfp.json"
+      ]
+    },
+    "Package_SIP": {
+      "count": 16,
+      "files": [
+        "footprints/package-sip.json"
+      ]
+    },
+    "Package_SO": {
+      "count": 403,
+      "files": [
+        "footprints/package-so.json"
+      ]
+    },
+    "Package_SON": {
+      "count": 115,
+      "files": [
+        "footprints/package-son.json"
+      ]
+    },
+    "Package_SO_J-Lead": {
+      "count": 1,
+      "files": [
+        "footprints/package-so-j-lead.json"
+      ]
+    },
+    "Package_TO_SOT_SMD": {
+      "count": 137,
+      "files": [
+        "footprints/package-to-sot-smd.json"
+      ]
+    },
+    "Package_TO_SOT_THT": {
+      "count": 237,
+      "files": [
+        "footprints/package-to-sot-tht.json"
+      ]
+    },
+    "Panelization": {
+      "count": 31,
+      "files": [
+        "footprints/panelization.json"
+      ]
+    },
+    "Potentiometer_SMD": {
+      "count": 26,
+      "files": [
+        "footprints/potentiometer-smd.json"
+      ]
+    },
+    "Potentiometer_THT": {
+      "count": 112,
+      "files": [
+        "footprints/potentiometer-tht.json"
+      ]
+    },
+    "RF": {
+      "count": 3,
+      "files": [
+        "footprints/rf.json"
+      ]
+    },
+    "RF_Antenna": {
+      "count": 18,
+      "files": [
+        "footprints/rf-antenna.json"
+      ]
+    },
+    "RF_Converter": {
+      "count": 7,
+      "files": [
+        "footprints/rf-converter.json"
+      ]
+    },
+    "RF_GPS": {
+      "count": 16,
+      "files": [
+        "footprints/rf-gps.json"
+      ]
+    },
+    "RF_GSM": {
+      "count": 11,
+      "files": [
+        "footprints/rf-gsm.json"
+      ]
+    },
+    "RF_Mini-Circuits": {
+      "count": 31,
+      "files": [
+        "footprints/rf-mini-circuits.json"
+      ]
+    },
+    "RF_Module": {
+      "count": 69,
+      "files": [
+        "footprints/rf-module.json"
+      ]
+    },
+    "RF_Shielding": {
+      "count": 30,
+      "files": [
+        "footprints/rf-shielding.json"
+      ]
+    },
+    "RF_WiFi": {
+      "count": 1,
+      "files": [
+        "footprints/rf-wifi.json"
+      ]
+    },
+    "Relay_SMD": {
+      "count": 21,
+      "files": [
+        "footprints/relay-smd.json"
+      ]
+    },
+    "Relay_THT": {
+      "count": 118,
+      "files": [
+        "footprints/relay-tht.json"
+      ]
+    },
+    "Resistor_SMD": {
+      "count": 67,
+      "files": [
+        "footprints/resistor-smd.json"
+      ]
+    },
+    "Resistor_THT": {
+      "count": 105,
+      "files": [
+        "footprints/resistor-tht.json"
+      ]
+    },
+    "Rotary_Encoder": {
+      "count": 23,
+      "files": [
+        "footprints/rotary-encoder.json"
+      ]
+    },
+    "Sensor": {
+      "count": 15,
+      "files": [
+        "footprints/sensor.json"
+      ]
+    },
+    "Sensor_Audio": {
+      "count": 9,
+      "files": [
+        "footprints/sensor-audio.json"
+      ]
+    },
+    "Sensor_Current": {
+      "count": 35,
+      "files": [
+        "footprints/sensor-current.json"
+      ]
+    },
+    "Sensor_Distance": {
+      "count": 2,
+      "files": [
+        "footprints/sensor-distance.json"
+      ]
+    },
+    "Sensor_Humidity": {
+      "count": 4,
+      "files": [
+        "footprints/sensor-humidity.json"
+      ]
+    },
+    "Sensor_Motion": {
+      "count": 5,
+      "files": [
+        "footprints/sensor-motion.json"
+      ]
+    },
+    "Sensor_Pressure": {
+      "count": 9,
+      "files": [
+        "footprints/sensor-pressure.json"
+      ]
+    },
+    "Sensor_Voltage": {
+      "count": 1,
+      "files": [
+        "footprints/sensor-voltage.json"
+      ]
+    },
+    "Socket": {
+      "count": 15,
+      "files": [
+        "footprints/socket.json"
+      ]
+    },
+    "Symbol": {
+      "count": 209,
+      "files": [
+        "footprints/symbol.json"
+      ]
+    },
+    "TerminalBlock": {
+      "count": 45,
+      "files": [
+        "footprints/terminalblock.json"
+      ]
+    },
+    "TerminalBlock_4Ucon": {
+      "count": 28,
+      "files": [
+        "footprints/terminalblock-4ucon.json"
+      ]
+    },
+    "TerminalBlock_Altech": {
+      "count": 46,
+      "files": [
+        "footprints/terminalblock-altech.json"
+      ]
+    },
+    "TerminalBlock_CUI": {
+      "count": 23,
+      "files": [
+        "footprints/terminalblock-cui.json"
+      ]
+    },
+    "TerminalBlock_Degson": {
+      "count": 22,
+      "files": [
+        "footprints/terminalblock-degson.json"
+      ]
+    },
+    "TerminalBlock_Dinkle": {
+      "count": 29,
+      "files": [
+        "footprints/terminalblock-dinkle.json"
+      ]
+    },
+    "TerminalBlock_MetzConnect": {
+      "count": 61,
+      "files": [
+        "footprints/terminalblock-metzconnect.json"
+      ]
+    },
+    "TerminalBlock_Ningbo-Kagnex": {
+      "count": 22,
+      "files": [
+        "footprints/terminalblock-ningbo-kagnex.json"
+      ]
+    },
+    "TerminalBlock_Philmore": {
+      "count": 2,
+      "files": [
+        "footprints/terminalblock-philmore.json"
+      ]
+    },
+    "TerminalBlock_Phoenix": {
+      "count": 126,
+      "files": [
+        "footprints/terminalblock-phoenix.json"
+      ]
+    },
+    "TerminalBlock_RND": {
+      "count": 132,
+      "files": [
+        "footprints/terminalblock-rnd.json"
+      ]
+    },
+    "TerminalBlock_TE-Connectivity": {
+      "count": 11,
+      "files": [
+        "footprints/terminalblock-te-connectivity.json"
+      ]
+    },
+    "TerminalBlock_WAGO": {
+      "count": 170,
+      "files": [
+        "footprints/terminalblock-wago.json"
+      ]
+    },
+    "TerminalBlock_Wuerth": {
+      "count": 14,
+      "files": [
+        "footprints/terminalblock-wuerth.json"
+      ]
+    },
+    "TestPoint": {
+      "count": 57,
+      "files": [
+        "footprints/testpoint.json"
+      ]
+    },
+    "Transformer_SMD": {
+      "count": 42,
+      "files": [
+        "footprints/transformer-smd.json"
+      ]
+    },
+    "Transformer_THT": {
+      "count": 61,
+      "files": [
+        "footprints/transformer-tht.json"
+      ]
+    },
+    "Transistor_Power": {
+      "count": 3,
+      "files": [
+        "footprints/transistor-power.json"
+      ]
+    },
+    "Transistor_Power_Module": {
+      "count": 14,
+      "files": [
+        "footprints/transistor-power-module.json"
+      ]
+    },
+    "Valve": {
+      "count": 10,
+      "files": [
+        "footprints/valve.json"
+      ]
+    },
+    "Varistor": {
+      "count": 102,
+      "files": [
+        "footprints/varistor.json"
+      ]
+    }
+  }
+}

@@ -1,0 +1,561 @@
+{
+  "library": "sparkfun",
+  "license": "CC-BY-4.0",
+  "sourceUrl": "https://github.com/sparkfun/SparkFun-KiCad-Libraries",
+  "generatedAt": "2026-12-31T09:00:27.797Z",
+  "totalParts": 790,
+  "totalSymbols": 808,
+  "totalFootprints": 644,
+  "statusCounts": {
+    "preferred": 0,
+    "active": 790,
+    "not_recommended": 0,
+    "obsolete": 0,
+    "sourcing_difficulty": 0,
+    "preliminary": 0
+  },
+  "tables": [
+    {
+      "name": "SparkFun-Battery",
+      "slug": "sparkfun-battery",
+      "file": "tables/sparkfun-battery.json",
+      "count": 1,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "SparkFun-Board",
+      "slug": "sparkfun-board",
+      "file": "tables/sparkfun-board.json",
+      "count": 10,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "SparkFun-Camera",
+      "slug": "sparkfun-camera",
+      "file": "tables/sparkfun-camera.json",
+      "count": 1,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "SparkFun-Capacitor",
+      "slug": "sparkfun-capacitor",
+      "file": "tables/sparkfun-capacitor.json",
+      "count": 74,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "SparkFun-Clock",
+      "slug": "sparkfun-clock",
+      "file": "tables/sparkfun-clock.json",
+      "count": 18,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "SparkFun-Coil",
+      "slug": "sparkfun-coil",
+      "file": "tables/sparkfun-coil.json",
+      "count": 23,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "SparkFun-Connector",
+      "slug": "sparkfun-connector",
+      "file": "tables/sparkfun-connector.json",
+      "count": 169,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "SparkFun-DiscreteSemi",
+      "slug": "sparkfun-discretesemi",
+      "file": "tables/sparkfun-discretesemi.json",
+      "count": 52,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "SparkFun-Display",
+      "slug": "sparkfun-display",
+      "file": "tables/sparkfun-display.json",
+      "count": 4,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "SparkFun-Electromechanical",
+      "slug": "sparkfun-electromechanical",
+      "file": "tables/sparkfun-electromechanical.json",
+      "count": 9,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "SparkFun-Fuse",
+      "slug": "sparkfun-fuse",
+      "file": "tables/sparkfun-fuse.json",
+      "count": 8,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "SparkFun-GNSS",
+      "slug": "sparkfun-gnss",
+      "file": "tables/sparkfun-gnss.json",
+      "count": 25,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "SparkFun-Hardware",
+      "slug": "sparkfun-hardware",
+      "file": "tables/sparkfun-hardware.json",
+      "count": 1,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "SparkFun-IC-Amplifier",
+      "slug": "sparkfun-ic-amplifier",
+      "file": "tables/sparkfun-ic-amplifier.json",
+      "count": 4,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "SparkFun-IC-Comm",
+      "slug": "sparkfun-ic-comm",
+      "file": "tables/sparkfun-ic-comm.json",
+      "count": 11,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "SparkFun-IC-Conversion",
+      "slug": "sparkfun-ic-conversion",
+      "file": "tables/sparkfun-ic-conversion.json",
+      "count": 1,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "SparkFun-IC-Logic",
+      "slug": "sparkfun-ic-logic",
+      "file": "tables/sparkfun-ic-logic.json",
+      "count": 9,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "SparkFun-IC-Memory",
+      "slug": "sparkfun-ic-memory",
+      "file": "tables/sparkfun-ic-memory.json",
+      "count": 11,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "SparkFun-IC-Microcontroller",
+      "slug": "sparkfun-ic-microcontroller",
+      "file": "tables/sparkfun-ic-microcontroller.json",
+      "count": 14,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "SparkFun-IC-Power",
+      "slug": "sparkfun-ic-power",
+      "file": "tables/sparkfun-ic-power.json",
+      "count": 28,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "SparkFun-IC-Special-Function",
+      "slug": "sparkfun-ic-special-function",
+      "file": "tables/sparkfun-ic-special-function.json",
+      "count": 22,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "SparkFun-Jumper",
+      "slug": "sparkfun-jumper",
+      "file": "tables/sparkfun-jumper.json",
+      "count": 13,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "SparkFun-LED",
+      "slug": "sparkfun-led",
+      "file": "tables/sparkfun-led.json",
+      "count": 29,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "SparkFun-PowerSymbol",
+      "slug": "sparkfun-powersymbol",
+      "file": "tables/sparkfun-powersymbol.json",
+      "count": 27,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "SparkFun-Regulator",
+      "slug": "sparkfun-regulator",
+      "file": "tables/sparkfun-regulator.json",
+      "count": 18,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "SparkFun-Resistor",
+      "slug": "sparkfun-resistor",
+      "file": "tables/sparkfun-resistor.json",
+      "count": 116,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "SparkFun-RF",
+      "slug": "sparkfun-rf",
+      "file": "tables/sparkfun-rf.json",
+      "count": 34,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "SparkFun-Sensor",
+      "slug": "sparkfun-sensor",
+      "file": "tables/sparkfun-sensor.json",
+      "count": 27,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    },
+    {
+      "name": "SparkFun-Switch",
+      "slug": "sparkfun-switch",
+      "file": "tables/sparkfun-switch.json",
+      "count": 31,
+      "obsoleteCount": 0,
+      "notRecommendedCount": 0
+    }
+  ],
+  "symbols": {
+    "SparkFun-Aesthetic": {
+      "count": 9,
+      "files": [
+        "symbols/sparkfun-aesthetic.json"
+      ]
+    },
+    "SparkFun-Battery": {
+      "count": 1,
+      "files": [
+        "symbols/sparkfun-battery.json"
+      ]
+    },
+    "SparkFun-Board": {
+      "count": 10,
+      "files": [
+        "symbols/sparkfun-board.json"
+      ]
+    },
+    "SparkFun-Camera": {
+      "count": 2,
+      "files": [
+        "symbols/sparkfun-camera.json"
+      ]
+    },
+    "SparkFun-Capacitor": {
+      "count": 74,
+      "files": [
+        "symbols/sparkfun-capacitor.json"
+      ]
+    },
+    "SparkFun-Clock": {
+      "count": 18,
+      "files": [
+        "symbols/sparkfun-clock.json"
+      ]
+    },
+    "SparkFun-Coil": {
+      "count": 23,
+      "files": [
+        "symbols/sparkfun-coil.json"
+      ]
+    },
+    "SparkFun-Connector": {
+      "count": 169,
+      "files": [
+        "symbols/sparkfun-connector.json"
+      ]
+    },
+    "SparkFun-DiscreteSemi": {
+      "count": 52,
+      "files": [
+        "symbols/sparkfun-discretesemi.json"
+      ]
+    },
+    "SparkFun-Display": {
+      "count": 5,
+      "files": [
+        "symbols/sparkfun-display.json"
+      ]
+    },
+    "SparkFun-Electromechanical": {
+      "count": 9,
+      "files": [
+        "symbols/sparkfun-electromechanical.json"
+      ]
+    },
+    "SparkFun-Fuse": {
+      "count": 8,
+      "files": [
+        "symbols/sparkfun-fuse.json"
+      ]
+    },
+    "SparkFun-GNSS": {
+      "count": 25,
+      "files": [
+        "symbols/sparkfun-gnss.json"
+      ]
+    },
+    "SparkFun-Hardware": {
+      "count": 4,
+      "files": [
+        "symbols/sparkfun-hardware.json"
+      ]
+    },
+    "SparkFun-IC-Amplifier": {
+      "count": 4,
+      "files": [
+        "symbols/sparkfun-ic-amplifier.json"
+      ]
+    },
+    "SparkFun-IC-Comm": {
+      "count": 11,
+      "files": [
+        "symbols/sparkfun-ic-comm.json"
+      ]
+    },
+    "SparkFun-IC-Conversion": {
+      "count": 1,
+      "files": [
+        "symbols/sparkfun-ic-conversion.json"
+      ]
+    },
+    "SparkFun-IC-Logic": {
+      "count": 9,
+      "files": [
+        "symbols/sparkfun-ic-logic.json"
+      ]
+    },
+    "SparkFun-IC-Memory": {
+      "count": 11,
+      "files": [
+        "symbols/sparkfun-ic-memory.json"
+      ]
+    },
+    "SparkFun-IC-Microcontroller": {
+      "count": 14,
+      "files": [
+        "symbols/sparkfun-ic-microcontroller.json"
+      ]
+    },
+    "SparkFun-IC-Power": {
+      "count": 28,
+      "files": [
+        "symbols/sparkfun-ic-power.json"
+      ]
+    },
+    "SparkFun-IC-Special-Function": {
+      "count": 22,
+      "files": [
+        "symbols/sparkfun-ic-special-function.json"
+      ]
+    },
+    "SparkFun-Jumper": {
+      "count": 13,
+      "files": [
+        "symbols/sparkfun-jumper.json"
+      ]
+    },
+    "SparkFun-LED": {
+      "count": 29,
+      "files": [
+        "symbols/sparkfun-led.json"
+      ]
+    },
+    "SparkFun-PowerSymbol": {
+      "count": 27,
+      "files": [
+        "symbols/sparkfun-powersymbol.json"
+      ]
+    },
+    "SparkFun-Regulator": {
+      "count": 18,
+      "files": [
+        "symbols/sparkfun-regulator.json"
+      ]
+    },
+    "SparkFun-Resistor": {
+      "count": 116,
+      "files": [
+        "symbols/sparkfun-resistor.json"
+      ]
+    },
+    "SparkFun-RF": {
+      "count": 36,
+      "files": [
+        "symbols/sparkfun-rf.json"
+      ]
+    },
+    "SparkFun-Sensor": {
+      "count": 29,
+      "files": [
+        "symbols/sparkfun-sensor.json"
+      ]
+    },
+    "SparkFun-Switch": {
+      "count": 31,
+      "files": [
+        "symbols/sparkfun-switch.json"
+      ]
+    }
+  },
+  "footprints": {
+    "SparkFun-Aesthetic": {
+      "count": 109,
+      "files": [
+        "footprints/sparkfun-aesthetic.json"
+      ]
+    },
+    "SparkFun-Battery": {
+      "count": 2,
+      "files": [
+        "footprints/sparkfun-battery.json"
+      ]
+    },
+    "SparkFun-Board": {
+      "count": 12,
+      "files": [
+        "footprints/sparkfun-board.json"
+      ]
+    },
+    "SparkFun-Camera": {
+      "count": 1,
+      "files": [
+        "footprints/sparkfun-camera.json"
+      ]
+    },
+    "SparkFun-Capacitor": {
+      "count": 14,
+      "files": [
+        "footprints/sparkfun-capacitor.json"
+      ]
+    },
+    "SparkFun-Clock": {
+      "count": 8,
+      "files": [
+        "footprints/sparkfun-clock.json"
+      ]
+    },
+    "SparkFun-Coil": {
+      "count": 10,
+      "files": [
+        "footprints/sparkfun-coil.json"
+      ]
+    },
+    "SparkFun-Connector": {
+      "count": 216,
+      "files": [
+        "footprints/sparkfun-connector.json"
+      ]
+    },
+    "SparkFun-Display": {
+      "count": 6,
+      "files": [
+        "footprints/sparkfun-display.json"
+      ]
+    },
+    "SparkFun-Electromechanical": {
+      "count": 9,
+      "files": [
+        "footprints/sparkfun-electromechanical.json"
+      ]
+    },
+    "SparkFun-Fuse": {
+      "count": 5,
+      "files": [
+        "footprints/sparkfun-fuse.json"
+      ]
+    },
+    "SparkFun-GNSS": {
+      "count": 13,
+      "files": [
+        "footprints/sparkfun-gnss.json"
+      ]
+    },
+    "SparkFun-Hardware": {
+      "count": 11,
+      "files": [
+        "footprints/sparkfun-hardware.json"
+      ]
+    },
+    "SparkFun-Jumper": {
+      "count": 13,
+      "files": [
+        "footprints/sparkfun-jumper.json"
+      ]
+    },
+    "SparkFun-LED": {
+      "count": 45,
+      "files": [
+        "footprints/sparkfun-led.json"
+      ]
+    },
+    "SparkFun-RF": {
+      "count": 25,
+      "files": [
+        "footprints/sparkfun-rf.json"
+      ]
+    },
+    "SparkFun-Resistor": {
+      "count": 11,
+      "files": [
+        "footprints/sparkfun-resistor.json"
+      ]
+    },
+    "SparkFun-Semiconductor-Nonstandard": {
+      "count": 6,
+      "files": [
+        "footprints/sparkfun-semiconductor-nonstandard.json"
+      ]
+    },
+    "SparkFun-Semiconductor-Standard": {
+      "count": 82,
+      "files": [
+        "footprints/sparkfun-semiconductor-standard.json"
+      ]
+    },
+    "SparkFun-Sensor": {
+      "count": 20,
+      "files": [
+        "footprints/sparkfun-sensor.json"
+      ]
+    },
+    "SparkFun-Switch": {
+      "count": 26,
+      "files": [
+        "footprints/sparkfun-switch.json"
+      ]
+    }
+  }
+}

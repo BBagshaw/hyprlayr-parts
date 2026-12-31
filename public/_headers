@@ -18,3 +18,33 @@
 
 /cern/footprints/*
   Cache-Control: public, max-age=86400
+
+/sparkfun/index.json
+  Cache-Control: public, max-age=3600
+
+/sparkfun/search.json
+  Cache-Control: public, max-age=3600
+
+/sparkfun/tables/*
+  Cache-Control: public, max-age=86400
+
+/sparkfun/symbols/*
+  Cache-Control: public, max-age=86400
+
+/sparkfun/footprints/*
+  Cache-Control: public, max-age=86400
+
+/kicad/index.json
+  Cache-Control: public, max-age=3600
+
+/kicad/search.json
+  Cache-Control: public, max-age=3600
+
+/kicad/tables/*
+  Cache-Control: public, max-age=86400
+
+/kicad/symbols/*
+  Cache-Control: public, max-age=86400
+
+/kicad/footprints/*
+  Cache-Control: public, max-age=86400
